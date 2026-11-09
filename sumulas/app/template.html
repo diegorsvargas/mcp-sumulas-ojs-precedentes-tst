@@ -1,0 +1,448 @@
+<title>Súmulas Trabalhistas</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Banco de busca das Súmulas, Orientações Jurisprudenciais e Precedentes Normativos do TST e das Súmulas do TRT da 4ª Região.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+/* Layout: barra de busca fixa no topo + coluna única de fichas, como um fichário de jurisprudência. */
+:root {
+  --bg: #f3f5f8;
+  --surface: #ffffff;
+  --ink: #16202e;
+  --muted: #5a6779;
+  --line: #d9dfe8;
+  --accent: #0d5c75;
+  --accent-soft: #e2eef3;
+  --mark: #fde68a;
+  --mark-ink: #16202e;
+  --ok: #1f7a4d;
+  --ok-soft: #e3f3ea;
+  --warn: #b42318;
+  --warn-soft: #fbe9e7;
+  --font-ui: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-text: "Libre Caslon Text", Georgia, "Times New Roman", serif;
+  --font-code: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+  --radius: 10px;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f141b; --surface: #171e28; --ink: #e6ebf2; --muted: #9aa6b6; --line: #2a3442;
+    --accent: #5fb4d0; --accent-soft: #16303b; --mark: #6b5513; --mark-ink: #fff7d6;
+    --ok: #5cc28d; --ok-soft: #13301f; --warn: #f2877a; --warn-soft: #3a1a17; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f141b; --surface: #171e28; --ink: #e6ebf2; --muted: #9aa6b6; --line: #2a3442;
+  --accent: #5fb4d0; --accent-soft: #16303b; --mark: #6b5513; --mark-ink: #fff7d6;
+  --ok: #5cc28d; --ok-soft: #13301f; --warn: #f2877a; --warn-soft: #3a1a17; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--font-ui); }
+[hidden] { display: none !important; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--surface); }
+.wrap { max-width: 980px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--surface); border-bottom: 1px solid var(--line); }
+header.top .wrap { padding-block: 14px 12px; display: grid; gap: 10px; }
+.brand { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.brand h1 { margin: 0; font: 700 1.25rem/1.2 var(--font-text); letter-spacing: -0.01em; text-wrap: balance; }
+.brand .count { color: var(--muted); font-size: 0.82rem; }
+.search { display: flex; gap: 8px; align-items: center; background: var(--bg); border: 1.5px solid var(--line); border-radius: var(--radius); padding: 4px 6px 4px 12px; }
+.search:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.search svg { flex: none; color: var(--muted); }
+#q { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--ink); font: 500 1.05rem/1.4 var(--font-ui); padding: 9px 0; }
+#q::-webkit-search-cancel-button { display: none; }
+#q::placeholder { color: var(--muted); font-weight: 400; }
+.kbd { font: 600 0.72rem var(--font-code); color: var(--muted); border: 1px solid var(--line); border-radius: 5px; padding: 1px 6px; }
+button { font: inherit; color: inherit; cursor: pointer; }
+.clear { border: 0; background: transparent; color: var(--muted); padding: 6px 8px; border-radius: 6px; }
+.clear:hover { background: var(--accent-soft); color: var(--ink); }
+.filters { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 4px 11px; font-size: 0.82rem; font-weight: 500; color: var(--muted); display: inline-flex; gap: 6px; align-items: center; }
+.chip .n { font: 500 0.72rem var(--font-code); opacity: 0.8; }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.chip:focus-visible, button:focus-visible, a:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.seg button { border: 0; background: var(--surface); padding: 4px 10px; font-size: 0.82rem; color: var(--muted); }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
+label.check { display: inline-flex; gap: 6px; align-items: center; font-size: 0.82rem; color: var(--muted); cursor: pointer; }
+main .wrap { padding-block: 18px 48px; display: grid; gap: 14px; }
+.status-line { display: flex; flex-wrap: wrap; gap: 8px 16px; justify-content: space-between; align-items: baseline; color: var(--muted); font-size: 0.88rem; }
+.status-line strong { color: var(--ink); }
+.examples { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 0.82rem; color: var(--muted); }
+.examples button { border: 1px dashed var(--line); background: transparent; border-radius: 6px; padding: 2px 8px; font: 500 0.8rem var(--font-code); color: var(--accent); }
+.examples button:hover { border-style: solid; background: var(--accent-soft); }
+.list { display: grid; gap: 12px; }
+article.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px 12px; display: grid; gap: 8px; min-width: 0; }
+article.card.cancel { background: color-mix(in srgb, var(--surface) 92%, var(--warn-soft)); }
+.meta { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
+.sigla { font: 600 0.82rem var(--font-code); color: var(--accent); background: var(--accent-soft); padding: 2px 8px; border-radius: 6px; letter-spacing: 0.01em; }
+.fonte { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; font-weight: 600; }
+.pill { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; }
+.pill.ok { color: var(--ok); background: var(--ok-soft); }
+.pill.no { color: var(--warn); background: var(--warn-soft); }
+.card h2 { margin: 0; font: 600 0.98rem/1.35 var(--font-ui); letter-spacing: 0.01em; text-wrap: balance; }
+.card .sit { font-size: 0.8rem; color: var(--muted); }
+.texto { font: 400 1rem/1.65 var(--font-text); max-width: 72ch; }
+.texto p { margin: 0 0 0.55em; }
+.texto p:last-child { margin-bottom: 0; }
+.texto.clamp { max-height: 12.5em; overflow: hidden; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
+mark { background: var(--mark); color: var(--mark-ink); border-radius: 2px; padding: 0 1px; }
+.hist { border-top: 1px dashed var(--line); padding-top: 10px; display: grid; gap: 8px; font-size: 0.86rem; }
+.hist .ev { font-weight: 600; color: var(--ink); }
+.hist .old { font: italic 0.9rem/1.55 var(--font-text); color: var(--muted); padding-left: 14px; border-left: 2px solid var(--line); margin: 0; }
+.actions { display: flex; flex-wrap: wrap; gap: 4px; margin-left: -8px; }
+.actions button { border: 0; background: transparent; color: var(--accent); font-size: 0.82rem; font-weight: 600; padding: 5px 8px; border-radius: 6px; }
+.actions button:hover { background: var(--accent-soft); }
+.more { justify-self: center; border: 1px solid var(--line); background: var(--surface); padding: 8px 18px; border-radius: 8px; font-weight: 600; color: var(--accent); }
+.empty { background: var(--surface); border: 1px dashed var(--line); border-radius: var(--radius); padding: 24px; color: var(--muted); }
+.empty strong { color: var(--ink); }
+.back { justify-self: start; border: 0; background: transparent; color: var(--accent); font-weight: 600; padding: 4px 0; }
+footer { color: var(--muted); font-size: 0.8rem; display: grid; gap: 6px; border-top: 1px solid var(--line); padding-top: 14px; margin-top: 10px; }
+footer a { color: var(--accent); }
+.toast { position: fixed; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: var(--ink); color: var(--surface); padding: 8px 14px; border-radius: 8px; font-size: 0.85rem; z-index: 20; }
+@media (max-width: 560px) {
+  .brand h1 { font-size: 1.1rem; }
+  .kbd { display: none; }
+  header.top { position: static; }
+  article.card { padding: 14px 14px 10px; }
+}
+@media (prefers-reduced-motion: no-preference) { article.card { animation: in .18s ease-out; } @keyframes in { from { transform: translateY(3px); } to { transform: none; } } }
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <h1>Súmulas Trabalhistas</h1>
+      <span class="count" id="total"></span>
+    </div>
+    <form class="search" id="form" role="search" autocomplete="off">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+      <input id="q" type="search" inputmode="search" placeholder="Nº (ex.: 331, oj 394, pn 5, trt4 50) ou palavras (ex.: horas extras)" aria-label="Buscar súmulas, OJs e precedentes">
+      <span class="kbd" title="Atalho para focar a busca">/</span>
+      <button type="button" class="clear" id="limpar" hidden>Limpar</button>
+    </form>
+    <div class="filters">
+      <div class="chips" id="fontes" role="group" aria-label="Fontes"></div>
+      <div class="seg" id="situacao" role="group" aria-label="Situação">
+        <button type="button" data-v="Vigente" aria-pressed="true">Vigentes</button>
+        <button type="button" data-v="Cancelada" aria-pressed="false">Canceladas</button>
+        <button type="button" data-v="" aria-pressed="false">Todas</button>
+      </div>
+      <label class="check"><input type="checkbox" id="hist"> Buscar também no histórico</label>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="status-line">
+      <span id="resumo"></span>
+      <span class="examples" id="exemplos">Experimente:
+        <button type="button">331</button>
+        <button type="button">oj 394</button>
+        <button type="button">horas extras</button>
+        <button type="button">"dano moral"</button>
+        <button type="button">terceiriz -cancelada</button>
+        <button type="button">trt4 50</button>
+      </span>
+    </div>
+    <button type="button" class="back" id="voltar" hidden>← Voltar à lista</button>
+    <div class="list" id="lista" aria-live="polite"></div>
+    <button type="button" class="more" id="mais" hidden>Mostrar mais</button>
+    <footer>
+      <div>Busca sem acentos e sem diferença de maiúsculas. Várias palavras: todas precisam aparecer. Use <code>"aspas"</code> para trecho exato e <code>-palavra</code> para excluir. Digite só o número para buscar pela numeração; prefixos como <code>sum</code>, <code>oj</code>, <code>oj sdi2</code>, <code>pn</code> e <code>trt4</code> restringem a fonte.</div>
+      <div>Fontes: livro oficial de Súmulas, OJs e Precedentes Normativos do TST (2023) e compilado de Súmulas do TRT da 4ª Região. Confira sempre a redação no site do tribunal antes de citar.</div>
+      <!--REPO-ONLY--><div>Baixar: <a href="entregas/Sumulas_TST_Banco_de_Busca.xlsx">planilha Excel com painel de busca</a> · <a href="entregas/Sumulas_TST_formatadas.md">Súmulas TST (.md)</a> · <a href="entregas/OJs_e_Precedentes_Normativos_TST.md">OJs e PNs (.md)</a> · <a href="entregas/Sumulas_TRT4.md">Súmulas TRT4 (.md)</a></div><!--/REPO-ONLY-->
+    </footer>
+  </div>
+</main>
+<div class="toast" id="toast" hidden></div>
+
+<script id="dados" type="application/json">/*__DADOS__*/</script>
+<script>
+(function () {
+  "use strict";
+  var DADOS = JSON.parse(document.getElementById("dados").textContent);
+  var FONTES = [
+    ["Súmula TST", "Súmulas TST"], ["OJ SBDI-I", "OJ SBDI-I"], ["OJ SBDI-II", "OJ SBDI-II"],
+    ["OJ SBDI-I Transitória", "OJ SBDI-I Trans."], ["OJ SDC", "OJ SDC"], ["OJ TP/OE", "OJ TP/OE"],
+    ["PN", "Precedentes Normativos"], ["Súmula TRT4", "Súmulas TRT4"]
+  ];
+  var ORDEM = {}; FONTES.forEach(function (f, i) { ORDEM[f[0]] = i; });
+  var POR_PAGINA = 30;
+
+  function norm(s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
+  function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+
+  DADOS.forEach(function (r) {
+    r._t = norm(r.sigla + " " + r.titulo);
+    r._e = norm(r.situacao + " " + r.publicacao + " " + r.enunciado.join(" "));
+    r._h = norm(r.historico.map(function (h) { return h.texto; }).join(" "));
+  });
+  var POR_ID = {}; DADOS.forEach(function (r) { POR_ID[r.id] = r; });
+
+  // ---------- estado
+  var estado = { q: "", fontes: {}, status: "Vigente", hist: false, limite: POR_PAGINA };
+  try {
+    var salvo = JSON.parse(localStorage.getItem("sumulas-filtros") || "null");
+    if (salvo) { estado.fontes = salvo.fontes || {}; estado.status = salvo.status != null ? salvo.status : "Vigente"; estado.hist = !!salvo.hist; }
+  } catch (e) {}
+  function salvar() {
+    try { localStorage.setItem("sumulas-filtros", JSON.stringify({ fontes: estado.fontes, status: estado.status, hist: estado.hist })); } catch (e) {}
+  }
+
+  // ---------- interpretação da consulta
+  var VOCAB = /^(sum|sumula|sumulas|s|enunciado|oj|ojs|orientacao|orientacoes|jurisprudencial|pn|pns|precedente|precedentes|normativo|normativos|trt4|trt|tst|sdi1|sbdi1|sdi|sbdi|sdi2|sbdi2|sdc|tp|oe|tpoe|transitoria|1t|i|ii|1|2|4|n|no|nr|numero|da|do|de)$/;
+  function interpretar(q) {
+    var n = norm(q).trim();
+    if (!n) return { modo: "listar" };
+    var toks = n.replace(/[–\-.,:/º°ª#]/g, " ").split(/\s+/).filter(Boolean);
+    var ult = toks[toks.length - 1];
+    if (/^\d{1,4}$/.test(ult) && toks.slice(0, -1).every(function (t) { return VOCAB.test(t); })) {
+      var tem = function (re) { return toks.slice(0, -1).some(function (t) { return re.test(t); }); };
+      var set = null;
+      if (tem(/^trt4$/) || (tem(/^trt$/) && tem(/^4$/))) set = ["Súmula TRT4"];
+      else if (tem(/^(pn|pns|precedentes?|normativos?)$/)) set = ["PN"];
+      else if (tem(/^(oj|ojs|orientaco?e?s?|orientacao|jurisprudencial)$/) || tem(/^(sdi|sbdi|sdi1|sbdi1|sdi2|sbdi2|sdc|tp|oe|tpoe|transitoria|1t)$/)) {
+        if (tem(/^sdc$/)) set = ["OJ SDC"];
+        else if (tem(/^(tp|oe|tpoe)$/)) set = ["OJ TP/OE"];
+        else if (tem(/^(transitoria|1t)$/)) set = ["OJ SBDI-I Transitória"];
+        else if (tem(/^(sdi2|sbdi2|ii|2)$/)) set = ["OJ SBDI-II"];
+        else if (tem(/^(sdi1|sbdi1|i|1)$/)) set = ["OJ SBDI-I"];
+        else set = ["OJ SBDI-I", "OJ SBDI-II", "OJ SBDI-I Transitória", "OJ SDC", "OJ TP/OE"];
+      } else if (tem(/^(sum|sumula|sumulas|s|enunciado)$/)) set = tem(/^trt$/) ? ["Súmula TRT4"] : ["Súmula TST"];
+      return { modo: "numero", numero: parseInt(ult, 10), fontes: set };
+    }
+    var frases = [], excl = [], termos = [];
+    var resto = n.replace(/"([^"]+)"/g, function (_, f) { if (f.trim()) frases.push(f.trim()); return " "; });
+    resto.split(/\s+/).filter(Boolean).forEach(function (t) {
+      if (t[0] === "-" && t.length > 1) excl.push(t.slice(1)); else termos.push(t);
+    });
+    return { modo: "texto", termos: termos.concat(frases), excl: excl };
+  }
+
+  function fontesAtivas() {
+    var on = FONTES.filter(function (f) { return estado.fontes[f[0]]; }).map(function (f) { return f[0]; });
+    return on.length ? on : FONTES.map(function (f) { return f[0]; });
+  }
+
+  function contar(hay, t) { var c = 0, i = hay.indexOf(t); while (i !== -1) { c++; i = hay.indexOf(t, i + t.length); } return c; }
+
+  function buscar() {
+    var p = interpretar(estado.q);
+    var ativos = fontesAtivas();
+    var res;
+    if (p.modo === "numero") {
+      var set = p.fontes || ativos;
+      res = DADOS.filter(function (r) { return r.numero === p.numero && set.indexOf(r.rotulo) !== -1; });
+      res.sort(function (a, b) { return ORDEM[a.rotulo] - ORDEM[b.rotulo]; });
+      return { p: p, res: res, termos: [] };
+    }
+    var base = DADOS.filter(function (r) {
+      return ativos.indexOf(r.rotulo) !== -1 && (!estado.status || r.status === estado.status);
+    });
+    if (p.modo === "listar") {
+      base.sort(function (a, b) { return (ORDEM[a.rotulo] - ORDEM[b.rotulo]) || (a.numero - b.numero); });
+      return { p: p, res: base, termos: [] };
+    }
+    res = [];
+    var frase = p.termos.join(" ");
+    base.forEach(function (r) {
+      var tudo = r._t + " " + r._e + (estado.hist ? " " + r._h : "");
+      for (var i = 0; i < p.excl.length; i++) if (tudo.indexOf(p.excl[i]) !== -1) return;
+      var score = 0;
+      for (var j = 0; j < p.termos.length; j++) {
+        var t = p.termos[j];
+        if (tudo.indexOf(t) === -1) return;
+        score += contar(r._t, t) * 6 + contar(r._e, t) * 2 + (estado.hist ? contar(r._h, t) * 0.5 : 0);
+      }
+      if (frase.indexOf(" ") !== -1) score += contar(r._t, frase) * 12 + contar(r._e, frase) * 6;
+      r._s = score; res.push(r);
+    });
+    res.sort(function (a, b) { return (b._s - a._s) || (ORDEM[a.rotulo] - ORDEM[b.rotulo]) || (a.numero - b.numero); });
+    return { p: p, res: res, termos: p.termos };
+  }
+
+  // ---------- realce
+  function realcar(txt, termos) {
+    if (!termos.length) return esc(txt);
+    var n = norm(txt);
+    if (n.length !== txt.length) return esc(txt);
+    var faixas = [];
+    termos.forEach(function (t) {
+      if (!t) return;
+      var i = n.indexOf(t);
+      while (i !== -1) { faixas.push([i, i + t.length]); i = n.indexOf(t, i + t.length); }
+    });
+    if (!faixas.length) return esc(txt);
+    faixas.sort(function (a, b) { return a[0] - b[0]; });
+    var out = "", pos = 0;
+    faixas.forEach(function (f) {
+      if (f[0] < pos) { if (f[1] > pos) { out += "<mark>" + esc(txt.slice(pos, f[1])) + "</mark>"; pos = f[1]; } return; }
+      out += esc(txt.slice(pos, f[0])) + "<mark>" + esc(txt.slice(f[0], f[1])) + "</mark>"; pos = f[1];
+    });
+    return out + esc(txt.slice(pos));
+  }
+
+  // ---------- citação
+  function nomeLongo(r) {
+    switch (r.rotulo) {
+      case "Súmula TST": return "Súmula nº " + r.numero + " do TST";
+      case "Súmula TRT4": return "Súmula nº " + r.numero + " do TRT da 4ª Região";
+      case "PN": return "Precedente Normativo nº " + r.numero + " da SDC do TST";
+      case "OJ TP/OE": return "Orientação Jurisprudencial nº " + r.numero + " do Tribunal Pleno/Órgão Especial do TST";
+      default: return "Orientação Jurisprudencial nº " + r.numero + " da " + r.orgao + " do TST";
+    }
+  }
+  function citacao(r) {
+    return nomeLongo(r) + " — " + r.titulo + (r.status === "Cancelada" ? " (CANCELADA)" : "") + "\n\n" + r.enunciado.join("\n") + "\n\n(" + r.cabecalho + ")";
+  }
+
+  // ---------- render
+  var lista = document.getElementById("lista");
+  var ultimo = { res: [], termos: [] };
+
+  function card(r, termos, aberto) {
+    var cancel = r.status === "Cancelada";
+    var sit = [r.situacao, r.publicacao].filter(Boolean).join(" · ");
+    var enun = r.enunciado.length ? r.enunciado : ["(O texto desta " + (r.tipo === "Súmula" ? "súmula" : "orientação") + " não consta no livro oficial; veja o cabeçalho e o histórico.)"];
+    var tamanho = enun.join(" ").length;
+    var longo = tamanho > 900 && !aberto;
+    var h = '<article class="card' + (cancel ? " cancel" : "") + '" data-id="' + r.id + '">' +
+      '<div class="meta"><span class="sigla">' + esc(r.sigla) + '</span><span class="fonte">' + esc(r.rotulo === "PN" ? "Precedente Normativo" : r.rotulo) + '</span>' +
+      '<span class="pill ' + (cancel ? "no" : "ok") + '">' + (cancel ? "Cancelada" : "Vigente") + "</span></div>" +
+      "<h2>" + realcar(r.titulo, termos) + "</h2>" +
+      (sit ? '<div class="sit">' + realcar(sit, termos) + "</div>" : "") +
+      '<div class="texto' + (longo ? " clamp" : "") + '">' + enun.map(function (p) { return "<p>" + realcar(p, termos) + "</p>"; }).join("") + "</div>";
+    h += '<div class="hist"' + (aberto && r.historico.length ? "" : " hidden") + ">" + r.historico.map(function (x) {
+      return x.tipo === "evento" ? '<div class="ev">' + realcar(x.texto, termos) + "</div>" : '<p class="old">' + realcar(x.texto, termos) + "</p>";
+    }).join("") + "</div>";
+    h += '<div class="actions">' +
+      (longo ? '<button type="button" data-a="ler">Ler íntegra</button>' : "") +
+      (r.historico.length ? '<button type="button" data-a="hist" aria-expanded="' + (aberto ? "true" : "false") + '">' + (aberto ? "Ocultar histórico" : "Histórico de redação (" + r.historico.length + ")") + "</button>" : "") +
+      '<button type="button" data-a="copiar">Copiar texto</button>' +
+      '<button type="button" data-a="link">Copiar link</button></div></article>';
+    return h;
+  }
+
+  var nomes = {}; FONTES.forEach(function (f) { nomes[f[0]] = f[1]; });
+  function resumo(p, n) {
+    var el = document.getElementById("resumo");
+    var plural = n === 1 ? " resultado" : " resultados";
+    if (p.modo === "numero") {
+      var alvo = p.fontes ? p.fontes.map(function (f) { return nomes[f]; }).join(", ") : "todas as fontes selecionadas";
+      el.innerHTML = "<strong>" + n + "</strong>" + plural + " com o nº <strong>" + p.numero + "</strong> em " + esc(alvo) + " (vigentes e canceladas)";
+    } else if (p.modo === "listar") {
+      el.innerHTML = "<strong>" + n + "</strong> enunciados " + (estado.status === "Vigente" ? "vigentes" : estado.status === "Cancelada" ? "cancelados" : "") + " nas fontes selecionadas";
+    } else {
+      el.innerHTML = "<strong>" + n + "</strong>" + plural + " para <strong>" + esc(estado.q.trim()) + "</strong>";
+    }
+  }
+
+  function render() {
+    var id = (location.hash || "").slice(1);
+    var voltar = document.getElementById("voltar");
+    var mais = document.getElementById("mais");
+    if (id && POR_ID[id]) {
+      lista.innerHTML = card(POR_ID[id], [], true);
+      document.getElementById("resumo").innerHTML = "Exibindo <strong>" + esc(POR_ID[id].sigla) + "</strong>";
+      voltar.hidden = false; mais.hidden = true;
+      ultimo = { res: [POR_ID[id]], termos: [] };
+      return;
+    }
+    voltar.hidden = true;
+    var r = buscar();
+    ultimo = r;
+    resumo(r.p, r.res.length);
+    if (!r.res.length) {
+      lista.innerHTML = '<div class="empty"><strong>Nada encontrado.</strong> ' +
+        (r.p.modo === "numero" ? "Não há enunciado com esse número nas fontes escolhidas. Tente só o número, sem prefixo." :
+          "Tente menos palavras, um radical (ex.: <code>terceiriz</code>), marque “Todas” em situação ou inclua mais fontes.") + "</div>";
+      mais.hidden = true; return;
+    }
+    var abrir = r.p.modo === "numero" && r.res.length <= 2;
+    lista.innerHTML = r.res.slice(0, estado.limite).map(function (x) { return card(x, r.termos, abrir); }).join("");
+    mais.hidden = r.res.length <= estado.limite;
+    mais.textContent = "Mostrar mais (" + (r.res.length - estado.limite) + " restantes)";
+  }
+
+  function chips() {
+    var cont = {}; DADOS.forEach(function (r) { if (!estado.status || r.status === estado.status) cont[r.rotulo] = (cont[r.rotulo] || 0) + 1; });
+    document.getElementById("fontes").innerHTML = FONTES.map(function (f) {
+      return '<button type="button" class="chip" data-f="' + esc(f[0]) + '" aria-pressed="' + (estado.fontes[f[0]] ? "true" : "false") + '">' + esc(f[1]) + ' <span class="n">' + (cont[f[0]] || 0) + "</span></button>";
+    }).join("");
+    document.querySelectorAll("#situacao button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.v === estado.status ? "true" : "false"); });
+    document.getElementById("hist").checked = estado.hist;
+  }
+
+  // ---------- eventos
+  var q = document.getElementById("q");
+  var timer;
+  function aoDigitar() {
+    estado.q = q.value; estado.limite = POR_PAGINA;
+    document.getElementById("limpar").hidden = !q.value;
+    if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+    clearTimeout(timer); timer = setTimeout(render, 120);
+  }
+  q.addEventListener("input", aoDigitar);
+  document.getElementById("form").addEventListener("submit", function (e) { e.preventDefault(); clearTimeout(timer); render(); });
+  document.getElementById("limpar").addEventListener("click", function () { q.value = ""; aoDigitar(); q.focus(); });
+  document.getElementById("fontes").addEventListener("click", function (e) {
+    var b = e.target.closest(".chip"); if (!b) return;
+    var f = b.dataset.f; estado.fontes[f] = !estado.fontes[f]; estado.limite = POR_PAGINA;
+    salvar(); chips(); render();
+  });
+  document.getElementById("situacao").addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return;
+    estado.status = b.dataset.v; estado.limite = POR_PAGINA; salvar(); chips(); render();
+  });
+  document.getElementById("hist").addEventListener("change", function (e) { estado.hist = e.target.checked; salvar(); render(); });
+  document.getElementById("mais").addEventListener("click", function () { estado.limite += POR_PAGINA; render(); });
+  document.getElementById("voltar").addEventListener("click", function () { history.replaceState(null, "", location.pathname + location.search); render(); });
+  document.getElementById("exemplos").addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return;
+    q.value = b.textContent; aoDigitar(); clearTimeout(timer); render();
+  });
+  window.addEventListener("hashchange", render);
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "/" && document.activeElement !== q && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); q.focus(); q.select(); }
+    if (e.key === "Escape" && document.activeElement === q && q.value) { q.value = ""; aoDigitar(); }
+  });
+
+  var toastEl = document.getElementById("toast"), toastT;
+  function toast(m) { toastEl.textContent = m; toastEl.hidden = false; clearTimeout(toastT); toastT = setTimeout(function () { toastEl.hidden = true; }, 1800); }
+  function copiar(texto, ok) {
+    function fallback() {
+      var ta = document.createElement("textarea"); ta.value = texto; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      var feito = false; try { feito = document.execCommand("copy"); } catch (e) {}
+      document.body.removeChild(ta);
+      toast(feito ? ok : "Não foi possível copiar. Selecione o texto e copie manualmente.");
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(texto).then(function () { toast(ok); }, fallback);
+    else fallback();
+  }
+
+  lista.addEventListener("click", function (e) {
+    var b = e.target.closest("button[data-a]"); if (!b) return;
+    var art = b.closest("article"); var r = POR_ID[art.dataset.id];
+    var a = b.dataset.a;
+    if (a === "ler") { art.querySelector(".texto").classList.remove("clamp"); b.remove(); }
+    else if (a === "hist") {
+      var h = art.querySelector(".hist"); h.hidden = !h.hidden;
+      b.setAttribute("aria-expanded", h.hidden ? "false" : "true");
+      b.textContent = h.hidden ? "Histórico de redação (" + r.historico.length + ")" : "Ocultar histórico";
+    }
+    else if (a === "copiar") copiar(citacao(r), "Texto copiado");
+    else if (a === "link") copiar(location.href.split("#")[0] + "#" + r.id, "Link copiado");
+  });
+
+  var vig = DADOS.filter(function (r) { return r.status === "Vigente"; }).length;
+  document.getElementById("total").textContent = DADOS.length.toLocaleString("pt-BR") + " enunciados · " + vig.toLocaleString("pt-BR") + " vigentes";
+  chips(); render();
+})();
+</script>

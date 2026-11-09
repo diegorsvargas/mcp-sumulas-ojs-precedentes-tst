@@ -1,0 +1,48 @@
+# Banco de Súmulas Trabalhistas
+
+Sistema de busca de **Súmulas, Orientações Jurisprudenciais e Precedentes Normativos do TST** e das **Súmulas do TRT da 4ª Região**, com 1.434 enunciados (vigentes e cancelados).
+
+## Como usar
+
+**Site (recomendado):** abra `index.html` — publicado pelo GitHub Pages em `/sumulas/`. Também funciona offline: basta abrir o arquivo no navegador.
+
+- Digite um número (`331`) para buscar pela numeração em todas as fontes.
+- Use prefixos para restringir: `sum 9`, `oj 394`, `oj sdi2 10`, `oj sdc 5`, `pn 5`, `trt4 50`.
+- Ou digite palavras: `horas extras`. Todas as palavras precisam aparecer; não diferencia acentos nem maiúsculas.
+- `"dano moral"` (entre aspas) busca o trecho exato; `-cancelada` exclui uma palavra.
+- Filtros por fonte, por situação (vigentes, canceladas ou todas) e opção de buscar também no histórico de redação.
+- Cada resultado tem: íntegra, histórico de redação, **Copiar texto** (citação pronta) e **Copiar link** direto para o enunciado.
+
+**Planilha:** `entregas/Sumulas_TST_Banco_de_Busca.xlsx`
+- Aba **Busca**: painel com campos de número, até 3 palavras/trechos, fonte e situação. Mostra quantos resultados, uma lista com prévia e link "Abrir", e um leitor com a íntegra e o histórico do resultado escolhido.
+- Abas de leitura: Súmulas TST, **Súmulas TST Canceladas** (separadas), OJs TST, Precedentes Normativos, Súmulas TRT4, e OJs-PNs-TRT4 Canceladas.
+- Fórmulas clássicas (sem FILTRO dinâmico): funciona no Excel 2010+, Excel 365, LibreOffice e Google Planilhas.
+
+**Textos formatados (.md):** `entregas/Sumulas_TST_formatadas.md` (pedido principal), `entregas/OJs_e_Precedentes_Normativos_TST.md` e `entregas/Sumulas_TRT4.md`. Quebras de linha e hifenizações do PDF foram desfeitas; cabeçalho em destaque; histórico com as redações anteriores em itálico; duas linhas em branco entre um enunciado e outro.
+
+## Arquitetura
+
+Sem servidor, sem banco pago, sem login: os dados ficam embutidos na própria página (JSON de ~1,5 MB) e a busca roda no navegador. Hospedagem gratuita no GitHub Pages.
+
+```
+fontes/     arquivos originais (txt e md extraídos do PDF do TST, PDF do TRT4)
+scripts/    parsers e geradores (Python 3, sem dependências pagas)
+data/       base estruturada em JSON (um registro por enunciado)
+app/        modelo da página
+entregas/   .md formatados e planilha .xlsx
+index.html  sistema de busca (gerado)
+```
+
+### Regerar tudo
+
+```bash
+cd sumulas/scripts
+python3 parse_tst_sumulas.py && python3 parse_tst_oj_pn.py && python3 parse_trt4.py
+python3 gerar_md.py && python3 gerar_excel.py && python3 gerar_site.py
+```
+
+Requer `pdftotext` (poppler-utils) e o pacote Python `xlsxwriter`.
+
+Para atualizar a base quando o tribunal publicar novos enunciados, substitua os arquivos em `fontes/` e rode os comandos acima.
+
+> Os textos vêm da extração automática dos documentos oficiais. Confira a redação no site do tribunal antes de citar em peças.

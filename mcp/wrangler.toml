@@ -1,0 +1,8 @@
+# Configuração do Cloudflare Workers (plano gratuito)
+name = "sumulas-mcp"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+
+[vars]
+DATA_URL = "https://slimlegaltech.me/sumulas/data/base.json"
+SITE_URL = "https://slimlegaltech.me/sumulas/"

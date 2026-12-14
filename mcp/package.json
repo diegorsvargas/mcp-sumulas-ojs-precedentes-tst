@@ -1,0 +1,12 @@
+{
+  "name": "sumulas-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Conector MCP do Banco de Súmulas Trabalhistas (TST e TRT4)",
+  "scripts": {
+    "test": "node test/teste.mjs",
+    "dev": "npx wrangler@4 dev",
+    "deploy": "npx wrangler@4 deploy"
+  }
+}

@@ -2,15 +2,10 @@
 // Rodar: node mcp/test/teste.mjs
 import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
-import worker from "../src/index.js";
+import worker, { preparar } from "../src/index.js";
 
-const base = JSON.parse(readFileSync(new URL("../../sumulas/data/base.json", import.meta.url), "utf8"));
-for (const r of base) {
-  const n = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
-  r._t = n(r.sigla + " " + r.titulo);
-  r._e = n([r.situacao, r.publicacao, ...r.enunciado].join(" "));
-  r._h = n(r.historico.map((h) => h.texto).join(" "));
-}
+const bruto = readFileSync(new URL("../../sumulas/data/base.json", import.meta.url), "utf8");
+const base = preparar(JSON.parse(bruto));
 const env = { __dados: base };
 let id = 0;
 
@@ -62,9 +57,14 @@ await teste("palavras sem acento: terceirizacao", async () => {
   assert.match(t, /OJ-SDI1-383/);
 });
 await teste("trecho exato e exclusão", async () => {
-  const t = (await chamar("buscar_por_palavras", { consulta: "\"dano moral\" -cancelada", fontes: ["sumula-trt4"] })).content[0].text;
+  const t = (await chamar("buscar_por_palavras", { consulta: "\"dano moral\"", fontes: ["sumula-trt4"] })).content[0].text;
   assert.match(t, /resultado\(s\)/);
-  assert.doesNotMatch(t, /\(CANCELADA\)/);
+  assert.match(t, /dano moral/i);
+  // A exclusão com hífen precisa tirar os enunciados que têm a palavra.
+  const com = (await chamar("buscar_por_palavras", { consulta: "horas extras", limite: 30 })).content[0].text;
+  assert.match(com, /BANCÁRIO/);
+  const sem = (await chamar("buscar_por_palavras", { consulta: "horas extras -bancario", limite: 30 })).content[0].text;
+  assert.doesNotMatch(sem, /bancári/i); // (a consulta ecoada no topo traz "bancario" sem acento)
 });
 await teste("limite de resultados com texto completo", async () => {
   const t = (await chamar("buscar_por_palavras", { consulta: "horas extras", limite: 3 })).content[0].text;
@@ -84,5 +84,29 @@ await teste("erros claros para entrada inválida", async () => {
 await teste("GET em /mcp responde 405 e / explica o endereço", async () => {
   assert.equal((await worker.fetch(new Request("https://x.dev/mcp"), env)).status, 405);
   assert.match(await (await worker.fetch(new Request("https://x.dev/"), env)).text(), /x\.dev\/mcp/);
+});
+await teste("carrega a base do site pela internet", async () => {
+  globalThis.fetch = async () => new Response(bruto, { status: 200 });
+  const r = await worker.fetch(new Request("https://x.dev/mcp", {
+    method: "POST",
+    body: JSON.stringify({ jsonrpc: "2.0", id: 99, method: "tools/call", params: { name: "buscar_por_numero", arguments: { numero: 331, fonte: "sumula-tst" } } }),
+  }), {});
+  assert.match((await r.json()).result.content[0].text, /Súmula nº 331 do TST/);
+});
+await teste("site fora do ar: usa a última versão boa", async () => {
+  const agora = Date.now;
+  Date.now = () => agora() + 3 * 60 * 60 * 1000; // passa 3 horas: memória vencida
+  globalThis.fetch = async () => { throw new Error("sem conexão"); };
+  try {
+    const r = await worker.fetch(new Request("https://x.dev/mcp", {
+      method: "POST",
+      body: JSON.stringify({ jsonrpc: "2.0", id: 100, method: "tools/call", params: { name: "buscar_por_numero", arguments: { numero: 331, fonte: "sumula-tst" } } }),
+    }), {});
+    const res = (await r.json()).result;
+    assert.notEqual(res.isError, true);
+    assert.match(res.content[0].text, /Súmula nº 331 do TST/);
+  } finally {
+    Date.now = agora;
+  }
 });
 console.log(`\n${ok} testes passaram.`);

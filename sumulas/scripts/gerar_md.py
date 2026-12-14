@@ -1,6 +1,7 @@
 """Gera a base unificada (data/base.json) e os arquivos .md formatados."""
 import json
 from datetime import date
+from atualizacoes import aplicar
 from comum import DADOS, RAIZ, sem_acento
 
 ENTREGAS = RAIZ / "entregas"
@@ -15,6 +16,7 @@ def carregar():
         r["rotulo"] = "Súmula TST"
     for r in trt4:
         r["rotulo"] = "Súmula TRT4"
+    print("atualizações aplicadas:", aplicar(sum_tst + oj_pn))
     return sum_tst, oj_pn, trt4
 
 

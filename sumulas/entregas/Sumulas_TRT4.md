@@ -4,7 +4,7 @@ Total: **142** enunciados (113 vigentes e 29 cancelados).
 
 Texto reconstruído a partir da extração do PDF oficial: quebras de linha e hifenizações desfeitas, cabeçalho em destaque, histórico de redação com as redações anteriores em itálico.
 
-Gerado em 09/11/2026.
+Gerado em 14/12/2026.
 
 ---
 

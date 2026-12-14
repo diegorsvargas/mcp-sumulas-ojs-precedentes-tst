@@ -1,10 +1,10 @@
 # Súmulas do Tribunal Superior do Trabalho
 
-Total: **463** enunciados (330 vigentes e 133 cancelados).
+Total: **463** enunciados (306 vigentes e 157 cancelados).
 
 Texto reconstruído a partir da extração do PDF oficial: quebras de linha e hifenizações desfeitas, cabeçalho em destaque, histórico de redação com as redações anteriores em itálico.
 
-Gerado em 09/11/2026.
+Gerado em 14/12/2026.
 
 ---
 
@@ -54,11 +54,11 @@ O reajustamento salarial coletivo, determinado no curso do aviso prévio, benefi
 Redação original - RA 28/1969, DO-GB 21.08.1969
 
 
-### SUM-6 EQUIPARAÇÃO SALARIAL. ART. 461 DA CLT (redação do item VI alterada) – Res. 198/2015, republicada em razão de erro material – DEJT divulgado em 12, 15 e 16.06.2015
+### SUM-6 EQUIPARAÇÃO SALARIAL. ART. 461 DA CLT (itens I, II, VI, alínea "b", e X cancelados) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
-I - Para os fins previstos no § 2º do art. 461 da CLT, só é válido o quadro de pessoal organizado em carreira quando homologado pelo Ministério do Trabalho, excluindo-se, apenas, dessa exigência o quadro de carreira das entidades de direito público da administração direta, autárquica e fundacional aprovado por ato administrativo da autoridade competente. (ex-Súmula nº 06 – alterada pela Res. 104/2000, DJ 20.12.2000)
+[Item cancelado - Res. 225/2025] I - Para os fins previstos no § 2º do art. 461 da CLT, só é válido o quadro de pessoal organizado em carreira quando homologado pelo Ministério do Trabalho, excluindo-se, apenas, dessa exigência o quadro de carreira das entidades de direito público da administração direta, autárquica e fundacional aprovado por ato administrativo da autoridade competente. (ex-Súmula nº 06 – alterada pela Res. 104/2000, DJ 20.12.2000)
 
-II - Para efeito de equiparação de salários em caso de trabalho igual, conta-se o tempo de serviço na função e não no emprego. (ex-Súmula nº 135 - RA 102/1982, DJ 11.10.1982 e DJ 15.10.1982)
+[Item cancelado - Res. 225/2025] II - Para efeito de equiparação de salários em caso de trabalho igual, conta-se o tempo de serviço na função e não no emprego. (ex-Súmula nº 135 - RA 102/1982, DJ 11.10.1982 e DJ 15.10.1982)
 
 III - A equiparação salarial só é possível se o empregado e o paradigma exercerem a mesma função, desempenhando as mesmas tarefas, não importando se os cargos têm, ou não, a mesma denominação. (ex-OJ da SBDI-I nº 328 - DJ 09.12.2003)
 
@@ -66,7 +66,7 @@ IV - É desnecessário que, ao tempo da reclamação sobre equiparação salaria
 
 V - A cessão de empregados não exclui a equiparação salarial, embora exercida a função em órgão governamental estranho à cedente, se esta responde pelos salários do paradigma e do reclamante. (ex-Súmula nº 111 - RA 102/1980, DJ 25.09.1980)
 
-VI - Presentes os pressupostos do art. 461 da CLT, é irrelevante a circunstância de que o desnível salarial tenha origem em decisão judicial que beneficiou o paradigma, exceto: a) se decorrente de vantagem pessoal ou de tese jurídica superada pela jurisprudência de Corte Superior; b) na hipótese de equiparação salarial em cadeia, suscitada em defesa, se o empregador produzir prova do alegado fato modificativo, impeditivo ou extintivo do direito à equiparação salarial em relação ao paradigma remoto, considerada irrelevante, para esse efeito, a existência de diferença de tempo de serviço na função superior a dois anos entre o reclamante e os empregados paradigmas componentes da cadeia equiparatória, à exceção do paradigma imediato.
+[Alínea "b" cancelada - Res. 225/2025] VI - Presentes os pressupostos do art. 461 da CLT, é irrelevante a circunstância de que o desnível salarial tenha origem em decisão judicial que beneficiou o paradigma, exceto: a) se decorrente de vantagem pessoal ou de tese jurídica superada pela jurisprudência de Corte Superior; b) na hipótese de equiparação salarial em cadeia, suscitada em defesa, se o empregador produzir prova do alegado fato modificativo, impeditivo ou extintivo do direito à equiparação salarial em relação ao paradigma remoto, considerada irrelevante, para esse efeito, a existência de diferença de tempo de serviço na função superior a dois anos entre o reclamante e os empregados paradigmas componentes da cadeia equiparatória, à exceção do paradigma imediato.
 
 VII - Desde que atendidos os requisitos do art. 461 da CLT, é possível a equiparação salarial de trabalho intelectual, que pode ser avaliado por sua perfeição técnica, cuja aferição terá critérios objetivos. (ex-OJ da SBDI-I nº 298 - DJ 11.08.2003)
 
@@ -74,9 +74,13 @@ VIII - É do empregador o ônus da prova do fato impeditivo, modificativo ou ext
 
 IX - Na ação de equiparação salarial, a prescrição é parcial e só alcança as diferenças salariais vencidas no período de 5 (cinco) anos que precedeu o ajuizamento. (ex-Súmula nº 274 - alterada pela Res. 121/2003, DJ 21.11.2003)
 
-X - O conceito de "mesma localidade" de que trata o art. 461 da CLT refere-se, em princípio, ao mesmo município, ou a municípios distintos que, comprovadamente, pertençam à mesma região metropolitana. (ex-OJ da SBDI-I nº 252 - inserida em 13.03.2002)
+[Item cancelado - Res. 225/2025] X - O conceito de "mesma localidade" de que trata o art. 461 da CLT refere-se, em princípio, ao mesmo município, ou a municípios distintos que, comprovadamente, pertençam à mesma região metropolitana. (ex-OJ da SBDI-I nº 252 - inserida em 13.03.2002)
 
 **Histórico:**
+
+Itens I, II, VI, alínea "b", e X cancelados (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior: (redação do item VI alterada) – Res. 198/2015, republicada em razão de erro material – DEJT divulgado em 12, 15 e 16.06.2015
 
 Item VI alterado – (redação do item VI alterada na sessão do Tribunal Pleno realizada em 14.09.2012) Res. 185/2012, DEJT divulgado em 25, 26 e 27.09.2012
 
@@ -1058,7 +1062,7 @@ Se as faltas já são justificadas pela lei, consideram-se como ausências legai
 Redação original - RA 69/1978, DJ 26.09.1978
 
 
-### SUM-90 HORAS "IN ITINERE". TEMPO DE SERVIÇO (incorporadas as Súmulas nºs 324 e 325 e as Orientações Jurisprudenciais nºs 50 e 236 da SBDI-I) - Res. 129/2005, DJ 20, 22 e 25.04.2005
+### SUM-90 HORAS "IN ITINERE". TEMPO DE SERVIÇO (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 I - O tempo despendido pelo empregado, em condução fornecida pelo empregador, até o local de trabalho de difícil acesso, ou não servido por transporte público regular, e para o seu retorno é computável na jornada de trabalho. (ex-Súmula nº 90 - RA 80/1978, DJ 10.11.1978)
 
@@ -1071,6 +1075,10 @@ IV - Se houver transporte público regular em parte do trajeto percorrido em con
 V - Considerando que as horas "in itinere" são computáveis na jornada de trabalho, o tempo que extrapola a jornada legal é considerado como extraordinário e sobre ele deve incidir o adicional respectivo. (ex-OJ nº 236 da SBDI-I - inserida em 20.06.2001)
 
 **Histórico:**
+
+Súmula cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (incorporadas as Súmulas nºs 324 e 325 e as Orientações Jurisprudenciais nºs 50 e 236 da SBDI-I) - Res. 129/2005, DJ 20, 22 e 25.04.2005
 
 Súmula mantida - Res. 121/2003, DJ 19, 20 e 21.11.2003
 
@@ -1412,11 +1420,15 @@ Redação original - RA 115/1980, DJ 03.11.1980
 > *Nº 113 O sábado do bancário é dia útil não trabalhado e não dia de repouso remunerado, não cabendo assim a repercussão do pagamento de horas extras habituais sobre a sua remuneração.*
 
 
-### SUM-114 PRESCRIÇÃO INTERCORRENTE (mantida) - Res. 121/2003, DJ 19, 20 e 21.11.2003
+### SUM-114 PRESCRIÇÃO INTERCORRENTE (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 É inaplicável na Justiça do Trabalho a prescrição intercorrente.
 
 **Histórico:**
+
+Súmula cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (mantida) - Res. 121/2003, DJ 19, 20 e 21.11.2003
 
 Redação original - RA 116/1980, DJ 03.11.1980
 
@@ -1858,11 +1870,15 @@ A remuneração das férias inclui a das horas extraordinárias habitualmente pr
 Redação original - RA 102/1982, DJ 11.10.1982 e DJ 15.10.1982
 
 
-### SUM-152 GRATIFICAÇÃO. AJUSTE TÁCITO (mantida) - Res. 121/2003, DJ 19, 20 e 21.11.2003
+### SUM-152 GRATIFICAÇÃO. AJUSTE TÁCITO (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 O fato de constar do recibo de pagamento de gratificação o caráter de liberalidade não basta, por si só, para excluir a existência de ajuste tácito (ex-Prejulgado nº 25).
 
 **Histórico:**
+
+Súmula cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (mantida) - Res. 121/2003, DJ 19, 20 e 21.11.2003
 
 Redação original - RA 102/1982, DJ 11.10.1982 e DJ 15.10.1982
 
@@ -2695,7 +2711,7 @@ Redação original - Res. 14/1985, DJ 19.09.1985 e 24, 25 e 26.09.1985
 > *Nº 218 Recurso de revista contra acórdão proferido em agravo de instrumento É incabível recurso de revista contra acórdão regional prolatado em agravo de instrumento.*
 
 
-### SUM-219 HONORÁRIOS ADVOCATÍCIOS. CABIMENTO (alterada a redação do item I e acrescidos os itens IV a VI em decorrência do CPC de 2015) - Res. 204/2016, DEJT divulgado em 17, 18 e 21.03.2016
+### SUM-219 HONORÁRIOS ADVOCATÍCIOS. CABIMENTO (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 I - Na Justiça do Trabalho, a condenação ao pagamento de honorários advocatícios não decorre pura e simplesmente da sucumbência, devendo a parte, concomitantemente: a) estar assistida por sindicato da categoria profissional; b) comprovar a percepção de salário inferior ao dobro do salário mínimo ou encontrar -se em situação econômica que não lhe permita demandar sem prejuízo do próprio sustento ou da respectiva família (art.14, § 1º, da Lei nº 5.584/1970). (ex-OJ nº 305 da SBDI-I).
 
@@ -2710,6 +2726,10 @@ V - Em caso de assistência judiciária sindical ou de substituição processual
 VI - Nas causas em que a Fazenda Pública for parte, aplicar-se-ão os percentuais específicos de honorários advocatícios contemplados no Código de Processo Civil.
 
 **Histórico:**
+
+Súmula cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (alterada a redação do item I e acrescidos os itens IV a VI em decorrência do CPC de 2015) - Res. 204/2016, DEJT divulgado em 17, 18 e 21.03.2016
 
 Incorporada a Orientação Jurisprudencial nº 305 da SBDI-I ao item I - Res. 197/2015, DEJT divulgado em 14, 15 e 18.05.2015
 
@@ -2850,11 +2870,15 @@ Revista pela Súmula nº 344 - Res. 51/1995, DJ 21, 22 e 25.09.1995
 Redação original - Res. 14/1985, DJ 19.09.1985 e 24, 25 e 26.09.1985
 
 
-### SUM-228 ADICIONAL DE INSALUBRIDADE. BASE DE CÁLCULO (nova redação) - Res. 148/2008, DJ 04 e 07.07.2008 - Republicada DJ 08, 09 e 10.07.2008 (Súmula cuja eficácia está suspensa por decisão liminar do Supremo Tribunal Federal) - Res. 185/2012, DEJT divulgado em 25, 26 e 27.09.2012
+### SUM-228 ADICIONAL DE INSALUBRIDADE. BASE DE CÁLCULO (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 A partir de 9 de maio de 2008, data da publicação da Súmula Vinculante nº 4 do Supremo Tribunal Federal, o adicional de insalubridade será calculado sobre o salário básico, salvo critério mais vantajoso fixado em instrumento coletivo.
 
 **Histórico:**
+
+Súmula cancelada (perda de eficácia considerando a decisão da Rcl 6266, a partir da publicação em 18/04/2018) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (nova redação) - Res. 148/2008, DJ 04 e 07.07.2008 - Republicada DJ 08, 09 e 10.07.2008 (Súmula cuja eficácia está suspensa por decisão liminar do Supremo Tribunal Federal) - Res. 185/2012, DEJT divulgado em 25, 26 e 27.09.2012
 
 Nova redação - Res. 121/2003, DJ 19, 20 e 21.11.2003
 
@@ -3332,11 +3356,15 @@ Revista pela Súmula nº 343 - Res. 48/1995, DJ 30 e 31.08.1995 e 01.09.1995
 Redação original - Res. 2/1987, DJ 10, 11 e 14.12.1987
 
 
-### SUM-268 PRESCRIÇÃO. INTERRUPÇÃO. AÇÃO TRABALHISTA ARQUIVADA (nova redação) - Res. 121/2003, DJ 19, 20 e 21.11.2003
+### SUM-268 PRESCRIÇÃO. INTERRUPÇÃO. AÇÃO TRABALHISTA ARQUIVADA (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 A ação trabalhista, ainda que arquivada, interrompe a prescrição somente em relação aos pedidos idênticos.
 
 **Histórico:**
+
+Súmula cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (nova redação) - Res. 121/2003, DJ 19, 20 e 21.11.2003
 
 Redação original - Res. 1/1988, DJ 01, 02 e 03.03.1988
 
@@ -3439,11 +3467,15 @@ Redação original - Res. 9/1988, DJ 01, 02 e 03.03.1988
 > *O direito ao aviso prévio é irrenunciável pelo empregado. O pedido de dispensa de cumprimento não exime o empregador de pagar o valor respectivo, salvo comprovação de haver o prestador dos serviços obtido novo emprego.*
 
 
-### SUM-277 CONVENÇÃO COLETIVA DE TRABALHO OU ACORDO COLETIVO DE TRABALHO. EFICÁCIA. ULTRATIVIDADE. (Súmula declarada inconstitucional pelo Supremo Tribunal Federal, no julgamento da ADPF nº 323/DF, Rel Min. Gilmar Mendes, DJE de 15/09/2022.)
+### SUM-277 CONVENÇÃO COLETIVA DE TRABALHO OU ACORDO COLETIVO DE TRABALHO. EFICÁCIA. ULTRATIVIDADE (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 As cláusulas normativas dos acordos coletivos ou convenções coletivas integram os contratos individuais de trabalho e somente poderão ser modificadas ou suprimidas mediante negociação coletiva de trabalho.
 
 **Histórico:**
+
+Súmula cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (Súmula declarada inconstitucional pelo Supremo Tribunal Federal, no julgamento da ADPF nº 323/DF, Rel Min. Gilmar Mendes, DJE de 15/09/2022.)
 
 Súmula alterada – (redação alterada na sessão do Tribunal Pleno realizada em 14.09.2012) – (Súmula cuja aplicação está suspensa nos termos da medida cautelar deferida nos autos do processo STF-ADPF nº 323/DF Rel. Min. Gilmar Mendes) - Res. 185/2012 – DEJT divulgado em 25, 26 e 27.09.2012
 
@@ -3660,11 +3692,15 @@ A verificação mediante perícia de prestação de serviços em condições noc
 Redação original - Res. 3/1989, DJ 14, 18 e 19.04.1989
 
 
-### SUM-294 PRESCRIÇÃO. ALTERAÇÃO CONTRATUAL. TRABALHADOR URBANO (mantida) - Res. 121/2003, DJ 19, 20 e 21.11.2003
+### SUM-294 PRESCRIÇÃO. ALTERAÇÃO CONTRATUAL. TRABALHADOR URBANO (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 Tratando-se de ação que envolva pedido de prestações sucessivas decorrente de alteração do pactuado, a prescrição é total, exceto quando o direito à parcela esteja também assegurado por preceito de lei.
 
 **Histórico:**
+
+Súmula cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (mantida) - Res. 121/2003, DJ 19, 20 e 21.11.2003
 
 Redação original (cancelamento das Súmulas nºs 168 e 198) - Res. 4/1989, DJ 14, 18 e 19.04.1989
 
@@ -3897,11 +3933,15 @@ Redação original - Res. 3/1992, DJ 05, 12 e 19.11.1992
 Redação original - Res. 4/1992, DJ 05, 12 e 19.11.1992
 
 
-### SUM-307 JUROS. IRRETROATIVIDADE DO DECRETO-LEI Nº 2.322, DE 26.02.1987 (mantida) - Res. 121/2003, DJ 19, 20 e 21.11.2003
+### SUM-307 JUROS. IRRETROATIVIDADE DO DECRETO-LEI Nº 2.322, DE 26.02.1987 (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 A fórmula de cálculo de juros prevista no Decreto-Lei nº 2.322, de 26.02.1987 somente é aplicável a partir de 27.02.1987. Quanto ao período anterior, deve-se observar a legislação então vigente.
 
 **Histórico:**
+
+Súmula cancelada (perda de eficácia considerando a decisão da ADI 5867, ADI 6012, ADC 58 e ADC 59, a partir da publicação da ata de julgamento dos embargos de declaração em 09/12/2021) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (mantida) - Res. 121/2003, DJ 19, 20 e 21.11.2003
 
 Redação original - Res. 5/1992, DJ 05, 12 e 19.11.1992
 
@@ -3965,11 +4005,15 @@ Súmula cancelada - Res. 119/2003, DJ 01.10.2003
 Redação original - Res. 1/1993, DJ 06, 10 e 12.05.1993
 
 
-### SUM-311 BENEFÍCIO PREVIDENCIÁRIO A DEPENDENTE DE EX-EMPREGADO. CORREÇÃO MONETÁRIA. LEGISLAÇÃO APLICÁVEL (mantida) - Res. 121/2003, DJ 19, 20 e 21.11.2003
+### SUM-311 BENEFÍCIO PREVIDENCIÁRIO A DEPENDENTE DE EX-EMPREGADO. CORREÇÃO MONETÁRIA. LEGISLAÇÃO APLICÁVEL (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 O cálculo da correção monetária incidente sobre débitos relativos a benefícios previdenciários devidos a dependentes de ex-empregado pelo empregador, ou por entidade de previdência privada a ele vinculada, será o previsto na Lei nº 6.899, de 08.04.1981.
 
 **Histórico:**
+
+Súmula cancelada (perda de eficácia considerando a decisão da ADI 5867, ADI 6012, ADC 58 e ADC 59, a partir da publicação da ata de julgamento dos embargos de declaração em 09/12/2021) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (mantida) - Res. 121/2003, DJ 19, 20 e 21.11.2003
 
 Redação original - Res. 2/1993, DJ 06, 10 e 12.05.1993 - Republicada DJ 14, 20 e 21.05.1993
 
@@ -4068,11 +4112,15 @@ Redação original - Res. 11/1993, DJ 29.11, 01 e 03.12.1993
 > *Aplicam-se aos servidores públicos, contratados sob o regime da CLT, os reajustes decorrentes da correção automática dos salários pelo mecanismo denominado "gatilho", de que tratam os Decretos-Leis nºs 2.284/1986 e 2.302/1986.*
 
 
-### SUM-320 HORAS "IN ITINERE". OBRIGATORIEDADE DE CÔMPUTO NA JORNADA DE TRABALHO (mantida) - Res. 121/2003, DJ 19, 20 e 21.11.2003
+### SUM-320 HORAS "IN ITINERE". OBRIGATORIEDADE DE CÔMPUTO NA JORNADA DE TRABALHO (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 O fato de o empregador cobrar, parcialmente ou não, importância pelo transporte fornecido, para local de difícil acesso ou não servido por transporte regular, não afasta o direito à percepção das horas "in itinere".
 
 **Histórico:**
+
+Súmula cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (mantida) - Res. 121/2003, DJ 19, 20 e 21.11.2003
 
 Redação original - Res. 12/1993, DJ 29.11, 01 e 03.12.1993
 
@@ -4187,11 +4235,15 @@ Redação original - Res. 20/1993, DJ 21, 28.12.1993 e 04.01.1994
 > *O pagamento das férias, integrais ou proporcionais, gozadas ou não, na vigência da Constituição da República de 1988, sujeita-se ao acréscimo do terço previsto em seu art. 7º, inciso XVII.*
 
 
-### SUM-329 HONORÁRIOS ADVOCATÍCIOS. ART. 133 DA CF/1988 (mantida) - Res. 121/2003, DJ 19, 20 e 21.11.2003
+### SUM-329 HONORÁRIOS ADVOCATÍCIOS. ART. 133 DA CF/1988 (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 Mesmo após a promulgação da CF/1988, permanece válido o entendimento consubstanciado na Súmula nº 219 do Tribunal Superior do Trabalho.
 
 **Histórico:**
+
+Súmula cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (mantida) - Res. 121/2003, DJ 19, 20 e 21.11.2003
 
 Redação original - Res. 21/1993, DJ 21, 28.12.1993 e 04.01.1994
 
@@ -4225,9 +4277,9 @@ Redação original (revisão da Súmula nº 41) - Res. 22/1993, DJ 21, 28.12.199
 > *A quitação passada pelo empregado, com assistência de Entidade Sindical de sua categoria, ao empregador, com observância dos requisitos exigidos nos parágrafos do art. 477 da Consolidação das Leis do Trabalho, tem eficácia liberatória em relação às parcelas expressamente consignadas no recibo.*
 
 
-### SUM-331 CONTRATO DE PRESTAÇÃO DE SERVIÇOS. LEGALIDADE (nova redação do item IV e inseridos os itens V e VI à redação) - Res. 174/2011, DEJT divulgado em 27, 30 e 31.05.2011
+### SUM-331 CONTRATO DE PRESTAÇÃO DE SERVIÇOS. LEGALIDADE (item I cancelado) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
-I - A contratação de trabalhadores por empresa interposta é ilegal, formando-se o vínculo diretamente com o tomador dos serviços, salvo no caso de trabalho temporário (Lei nº 6.019, de 03.01.1974).
+[Item cancelado - Res. 225/2025] I - A contratação de trabalhadores por empresa interposta é ilegal, formando-se o vínculo diretamente com o tomador dos serviços, salvo no caso de trabalho temporário (Lei nº 6.019, de 03.01.1974).
 
 II - A contratação irregular de trabalhador, mediante empresa interposta, não gera vínculo de emprego com os órgãos da Administração Pública direta, indireta ou fundacional (art. 37, II, da CF/1988).
 
@@ -4240,6 +4292,10 @@ V - Os entes integrantes da Administração Pública direta e indireta respondem
 VI – A responsabilidade subsidiária do tomador de serviços abrange todas as verbas decorrentes da condenação referentes ao período da prestação laboral.
 
 **Histórico:**
+
+Item I cancelado (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior: (nova redação do item IV e inseridos os itens V e VI à redação) - Res. 174/2011, DEJT divulgado em 27, 30 e 31.05.2011
 
 Súmula mantida - Res. 121/2003, DJ 19, 20 e 21.11.2003
 
@@ -4774,11 +4830,15 @@ Não se aplica a alçada em ação rescisória e em mandado de segurança. (ex-O
 13
 
 
-### SUM-366 CARTÃO DE PONTO. REGISTRO. HORAS EXTRAS. MINUTOS QUE ANTECEDEM E SUCEDEM A JORNADA DE TRABALHO (nova redação) - Res. 197/2015, DEJT divulgado em 14, 15 e 18.05.2015
+### SUM-366 CARTÃO DE PONTO. REGISTRO. HORAS EXTRAS. MINUTOS QUE ANTECEDEM E SUCEDEM A JORNADA DE TRABALHO (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 Não serão descontadas nem computadas como jornada extraordinária as variações de horário do registro de ponto não excedentes de cinco minutos, observado o limite máximo de dez minutos diários. Se ultrapassado esse limite, será considerada como extra a totalidade do tempo que exceder a jornada normal, pois configurado tempo à disposição do empregador, não importando as atividades desenvolvidas pelo empregado ao longo do tempo residual (troca de uniforme, lanche, higiene pessoal, etc).
 
 **Histórico:**
+
+Súmula cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (nova redação) - Res. 197/2015, DEJT divulgado em 14, 15 e 18.05.2015
 
 Redação original - Res. 129/2005, DJ 20, 22 e 25.04.2005
 
@@ -4896,11 +4956,17 @@ A projeção do contrato de trabalho para o futuro, pela concessão do aviso pr�
 I – inseridas, respectivamente, em 28.11.1995 e 27.11.1998)
 
 
-### SUM-372 GRATIFICAÇÃO DE FUNÇÃO. SUPRESSÃO OU REDUÇÃO. LIMITES (conversão das Orientações Jurisprudenciais nos 45 e 303 da SBDI-I) - Res. 129/2005, DJ 20, 22 e 25.04.2005
+### SUM-372 GRATIFICAÇÃO DE FUNÇÃO. SUPRESSÃO OU REDUÇÃO. LIMITES (item I cancelado) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
-I - Percebida a gratificação de função por dez ou mais anos pelo empregado, se o empregador, sem justo motivo, revertê-lo a seu cargo efetivo, não poderá retirar-lhe a gratificação tendo em vista o princípio da estabilidade financeira. (ex-OJ nº 45 da SBDI-I - inserida em 25.11.1996)
+[Item cancelado - Res. 225/2025] I - Percebida a gratificação de função por dez ou mais anos pelo empregado, se o empregador, sem justo motivo, revertê-lo a seu cargo efetivo, não poderá retirar-lhe a gratificação tendo em vista o princípio da estabilidade financeira. (ex-OJ nº 45 da SBDI-I - inserida em 25.11.1996)
 
 II - Mantido o empregado no exercício da função comissionada, não pode o empregador reduzir o valor da gratificação. (ex-OJ nº 303 da SBDI-I - DJ 11.08.2003)
+
+**Histórico:**
+
+Item I cancelado (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior: (conversão das Orientações Jurisprudenciais nos 45 e 303 da SBDI-I) - Res. 129/2005, DJ 20, 22 e 25.04.2005
 
 
 ### SUM-373 GRATIFICAÇÃO SEMESTRAL. CONGELAMENTO. PRESCRIÇÃO PARCIAL (conversão da Orientação Jurisprudencial nº 46 da SBDI-I) - Res. 129/2005, DJ 20, 22 e 25.04.2005
@@ -4913,9 +4979,15 @@ Tratando-se de pedido de diferença de gratificação semestral que teve seu val
 Empregado integrante de categoria profissional diferenciada não tem o direito de haver de seu empregador vantagens previstas em instrumento coletivo no qual a empresa não foi representada por órgão de classe de sua categoria. (ex-OJ nº 55 da SBDI-I - inserida em 25.11.1996)
 
 
-### SUM-375 REAJUSTES SALARIAIS PREVISTOS EM NORMA COLETIVA. PREVALÊNCIA DA LEGISLAÇÃO DE POLÍTICA SALARIAL (conversão da Orientação Jurisprudencial nº 69 da SBDI-I e da Orientação Jurisprudencial nº 40 da SBDI-II) - Res. 129/2005, DJ 20, 22 e 25.04.2005
+### SUM-375 REAJUSTES SALARIAIS PREVISTOS EM NORMA COLETIVA. PREVALÊNCIA DA LEGISLAÇÃO DE POLÍTICA SALARIAL (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 Os reajustes salariais previstos em norma coletiva de trabalho não prevalecem frente à legislação superveniente de política salarial. (ex-OJs nºs 69 da SBDI-I - inserida em 14.03.1994 - e 40 da SBDI-II - inserida em 20.09.2000)
+
+**Histórico:**
+
+Súmula cancelada (perda de eficácia considerando a decisão do ARE 1.121.633, a partir da publicação da ata de julgamento em 14/06/2022) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (conversão da Orientação Jurisprudencial nº 69 da SBDI-I e da Orientação Jurisprudencial nº 40 da SBDI-II) - Res. 129/2005, DJ 20, 22 e 25.04.2005
 
 
 ### SUM-376 HORAS EXTRAS. LIMITAÇÃO. ART. 59 DA CLT. REFLEXOS (conversão das Orientações Jurisprudenciais nºs 89 e 117 da SBDI-I) - Res. 129/2005, DJ 20, 22 e 25.04.2005
@@ -4925,11 +4997,15 @@ I - A limitação legal da jornada suplementar a duas horas diárias não exime 
 II - O valor das horas extras habitualmente prestadas integra o cálculo dos haveres trabalhistas, independentemente da limitação prevista no "caput" do art. 59 da CLT. (ex-OJ nº 89 da SBDI-I - inserida em 28.04.1997)
 
 
-### SUM-377 PREPOSTO. EXIGÊNCIA DA CONDIÇÃO DE EMPREGADO (nova redação) - Res. 146/2008, DJ 28.04.2008, 02 e 05 .05.2008
+### SUM-377 PREPOSTO. EXIGÊNCIA DA CONDIÇÃO DE EMPREGADO (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 Exceto quanto à reclamação de empregado doméstico, ou contra micro ou pequeno empresário, o preposto deve ser necessariamente empregado do reclamado. Inteligência do art. 843, § 1º, da CLT e do art. 54 da Lei Complementar nº 123, de 14 de dezembro de 2006.
 
 **Histórico:**
+
+Súmula cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (nova redação) - Res. 146/2008, DJ 28.04.2008, 02 e 05 .05.2008
 
 Redação original – Res. 129/2005, DJ 20, 22 e 25.04.2005
 
@@ -5493,9 +5569,15 @@ Redação original (conversão da Orientação Jurisprudencial nº 90 da SBDI-II
 > *Não se conhece de recurso para o TST, pela ausência do requisito de admissibilidade inscrito no art. 514, II, do CPC, quando as razões do recorrente não impugnam os fundamentos da decisão recorrida, nos termos em que fora proposta. (ex-OJ nº 90 da SBDI-II - inserida em 27.05.2002)*
 
 
-### SUM-423 TURNO ININTERRUPTO DE REVEZAMENTO. FIXAÇÃO DE JORNADA DE TRABALHO MEDIANTE NEGOCIAÇÃO COLETIVA. VALIDADE (conversão da Orientação Jurisprudencial nº 169 da SBDI-I) - Res. 139/2006 – DJ 10, 11 e 13.10.2006
+### SUM-423 TURNO ININTERRUPTO DE REVEZAMENTO. FIXAÇÃO DE JORNADA DE TRABALHO MEDIANTE NEGOCIAÇÃO COLETIVA. VALIDADE (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 Estabelecida jornada superior a seis horas e limitada a oito horas por meio de regular negociação coletiva, os empregados submetidos a turnos ininterruptos de revezamento não tem direito ao pagamento da 7ª e 8ª horas como extras.
+
+**Histórico:**
+
+Súmula cancelada (perda de eficácia considerando a decisão do ARE 1.121.633, a partir da publicação da ata de julgamento em 14/06/2022) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (conversão da Orientação Jurisprudencial nº 169 da SBDI-I) - Res. 139/2006 – DJ 10, 11 e 13.10.2006
 
 
 ### SUM-424 RECURSO ADMINISTRATIVO. PRESSUPOSTO DE ADMISSIBILIDADE. DEPÓSITO PRÉVIO DA MULTA ADMINISTRATIVA. NÃO RECEPÇÃO PELA CONSTITUIÇÃO FEDERAL DO § 1º DO ART. 636 DA CLT - Res. 160/2009, DEJT divulgado em 23, 24 e 25.11.2009
@@ -5508,9 +5590,15 @@ O §1º do art. 636 da CLT, que estabelece a exigência de prova do depósito pr
 O jus postulandi das partes, estabelecido no art. 791 da CLT, limita-se às Varas do Trabalho e aos Tribunais Regionais do Trabalho, não alcançando a ação rescisória, a ação cautelar, o mandado de segurança e os recursos de competência do Tribunal Superior do Trabalho.
 
 
-### SUM-426 DEPÓSITO RECURSAL. UTILIZAÇÃO DA GUIA GFIP. OBRIGATORIEDADE (editada em decorrência do julgamento do processo TST-IUJEEDRR 91700-09.2006.5.18.0006) - Res. 174/2011, DEJT divulgado em 27, 30 e 31.05.2011
+### SUM-426 DEPÓSITO RECURSAL. UTILIZAÇÃO DA GUIA GFIP. OBRIGATORIEDADE (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 Nos dissídios individuais o depósito recursal será efetivado mediante a utilização da Guia de Recolhimento do FGTS e Informações à Previdência Social – GFIP, nos termos dos §§ 4º e 5º do art. 899 da CLT, admitido o depósito judicial, realizado na sede do juízo e à disposição deste, na hipótese de relação de trabalho não submetida ao regime do FGTS.
+
+**Histórico:**
+
+Súmula cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (editada em decorrência do julgamento do processo TST-IUJEEDRR 91700-09.2006.5.18.0006) - Res. 174/2011, DEJT divulgado em 27, 30 e 31.05.2011
 
 
 ### SUM-427 INTIMAÇÃO. PLURALIDADE DE ADVOGADOS. PUBLICAÇÃO EM NOME DE ADVOGADO DIVERSO DAQUELE EXPRESSAMENTE INDICADO. NULIDADE (editada em decorrência do julgamento do processo TST-IUJERR 5400-31.2004.5.09.0017) - Res. 174/2011, DEJT divulgado em 27, 30 e 31.05.2011
@@ -5531,9 +5619,15 @@ Redação original – Res. 174/2011, DEJT divulgado em 27, 30 e 31.05.2011
 > *Nº 428 Sobreaviso (conversão da Orientação Jurisprudencial n.º 49 da SBDI-I) O uso de aparelho de intercomunicação, a exemplo de BIP, “pager” ou aparelho celular, pelo empregado, por si só, não caracteriza o regime de sobreaviso, uma vez que o empregado não permanece em sua residência aguardando, a qualquer momento, convocação para o serviço.*
 
 
-### SUM-429 TEMPO À DISPOSIÇÃO DO EMPREGADOR. ART. 4º DA CLT. PERÍODO DE DESLOCAMENTO ENTRE A PORTARIA E O LOCAL DE TRABALHO - Res. 174/2011, DEJT divulgado em 27, 30 e 31.05.2011
+### SUM-429 TEMPO À DISPOSIÇÃO DO EMPREGADOR. ART. 4º DA CLT. PERÍODO DE DESLOCAMENTO ENTRE A PORTARIA E O LOCAL DE TRABALHO (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 Considera-se à disposição do empregador, na forma do art. 4º da CLT, o tempo necessário ao deslocamento do trabalhador entre a portaria da empresa e o local de trabalho, desde que supere o limite de 10 (dez) minutos diários.
+
+**Histórico:**
+
+Súmula cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: - Res. 174/2011, DEJT divulgado em 27, 30 e 31.05.2011
 
 
 ### SUM-430 ADMINISTRAÇÃO PÚBLICA INDIRETA. CONTRATAÇÃO. AUSÊNCIA DE CONCURSO PÚBLICO. NULIDADE. ULTERIOR PRIVATIZAÇÃO. CONVALIDAÇÃO. INSUBSISTÊNCIA DO VÍCIO - Res. 177/2012, DEJT divulgado em 13, 14 e 15.02.2012
@@ -5591,7 +5685,7 @@ I - A União, Estados, Municípios e Distrito Federal, suas autarquias e fundaç
 II - Para os efeitos do item anterior, é essencial que o signatário ao menos declare-se exercente do cargo de procurador, não bastando a indicação do número de inscrição na Ordem dos Advogados do Brasil.
 
 
-### SUM-437 INTERVALO INTRAJORNADA PARA REPOUSO E ALIMENTAÇÃO. APLICAÇÃO DO ART. 71 DA CLT (conversão das Orientações Jurisprudenciais nºs 307, 342, 354, 380 e 381 da SBDI-I) - Res. 185/2012, DEJT divulgado em 25, 26 e 27.09.2012
+### SUM-437 INTERVALO INTRAJORNADA PARA REPOUSO E ALIMENTAÇÃO. APLICAÇÃO DO ART. 71 DA CLT (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 I - Após a edição da Lei nº 8.923/94, a não concessão ou a concessão parcial do intervalo intrajornada mínimo, para repouso e alimentação, a empregados urbanos e rurais, implica o pagamento total do período correspondente, e não apenas daquele suprimido, com acréscimo de, no mínimo, 50% sobre o valor da remuneração da hora normal de trabalho (art. 71 da CLT), sem prejuízo do cômputo da efetiva jornada de labor para efeito de remuneração.
 
@@ -5601,15 +5695,27 @@ III - Possui natureza salarial a parcela prevista no art. 71, § 4º, da CLT, co
 
 IV - Ultrapassada habitualmente a jornada de seis horas de trabalho, é devido o gozo do intervalo intrajornada mínimo de uma hora, obrigando o empregador a remunerar o período para descanso e alimentação não usufruído como extra, acrescido do respectivo adicional, na forma prevista no art. 71, caput e § 4º da CLT.
 
+**Histórico:**
+
+Súmula cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (conversão das Orientações Jurisprudenciais nºs 307, 342, 354, 380 e 381 da SBDI-I) - Res. 185/2012, DEJT divulgado em 25, 26 e 27.09.2012
+
 
 ### SUM-438 INTERVALO PARA RECUPERAÇÃO TÉRMICA DO EMPREGADO. AMBIENTE ARTIFICIALMENTE FRIO. HORAS EXTRAS. ART. 253 DA CLT. APLICAÇÃO ANALÓGICA - Res. 185/2012, DEJT divulgado em 25, 26 e 27.09.2012
 
 O empregado submetido a trabalho contínuo em ambiente artificialmente frio, nos termos do parágrafo único do art. 253 da CLT, ainda que não labore em câmara frigorífica, tem direito ao intervalo intrajornada previsto no caput do art. 253 da CLT.
 
 
-### SUM-439 DANOS MORAIS. JUROS DE MORA E ATUALIZAÇÃO MONETÁRIA. TERMO INICIAL - Res. 185/2012, DEJT divulgado em 25, 26 e 27.09.2012
+### SUM-439 DANOS MORAIS. JUROS DE MORA E ATUALIZAÇÃO MONETÁRIA. TERMO INICIAL (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 Nas condenações por dano moral, a atualização monetária é devida a partir da data da decisão de arbitramento ou de alteração do valor. Os juros incidem desde o ajuizamento da ação, nos termos do art. 883 da CLT.
+
+**Histórico:**
+
+Súmula cancelada (perda de eficácia considerando a decisão da ADI 5867, ADI 6012, ADC 58 e ADC 59, a partir da publicação da ata de julgamento dos embargos de declaração em 09/12/2021) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: - Res. 185/2012, DEJT divulgado em 25, 26 e 27.09.2012
 
 
 ### SUM-440 AUXÍLIO-DOENÇA ACIDENTÁRIO. APOSENTADORIA POR INVALIDEZ. SUSPENSÃO DO CONTRATO DE TRABALHO. RECONHECIMENTO DO DIREITO À MANUTENÇÃO DE PLANO DE SAÚDE OU DE ASSISTÊNCIA MÉDICA Res. 185/2012, DEJT divulgado em 25, 26 e 27.09.2012
@@ -5632,9 +5738,15 @@ Nas causas sujeitas ao procedimento sumaríssimo, a admissibilidade de recurso d
 Presume-se discriminatória a despedida de empregado portador do vírus HIV ou de outra doença grave que suscite estigma ou preconceito. Inválido o ato, o empregado tem direito à reintegração no emprego.
 
 
-### SUM-444 JORNADA DE TRABALHO. NORMA COLETIVA. LEI. ESCALA DE 12 POR 36. VALIDADE - Res. 185/2012, DEJT divulgado em 25, 26 e 27.09.2012 – republicada em decorrência do despacho proferido no processo TST-P/2012.2 – DEJT divulgado em 26.11.2012
+### SUM-444 JORNADA DE TRABALHO. NORMA COLETIVA. LEI. ESCALA DE 12 POR 36. VALIDADE (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 É valida, em caráter excepcional, a jornada de doze horas de trabalho por trinta e seis de descanso, prevista em lei ou ajustada exclusivamente mediante acordo coletivo de trabalho ou convenção coletiva de trabalho, assegurada a remuneração em dobro dos feriados trabalhados. O empregado não tem direito ao pagamento de adicional referente ao labor prestado na décima primeira e décima segunda horas.
+
+**Histórico:**
+
+Súmula cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: - Res. 185/2012, DEJT divulgado em 25, 26 e 27.09.2012 – republicada em decorrência do despacho proferido no processo TST-P/2012.2 – DEJT divulgado em 26.11.2012
 
 
 ### SUM-445 INADIMPLEMENTO DE VERBAS TRABALHISTAS. FRUTOS. POSSE DE MÁ-FÉ. ART. 1.216 DO CÓDIGO CIVIL. INAPLICABILIDADE AO DIREITO DO TRABALHO - Res. 189/2013, DEJT divulgado em 13, 14 e 15.03.2013
@@ -5659,16 +5771,26 @@ I - Não basta a constatação da insalubridade por meio de laudo pericial para 
 II – A higienização de instalações sanitárias de uso público ou coletivo de grande circulação, e a respectiva coleta de lixo, por não se equiparar à limpeza em residências e escritórios, enseja o pagamento de adicional de insalubridade em grau máximo, incidindo o disposto no Anexo 14 da NR-15 da Portaria do MTE nº 3.214/78 quanto à coleta e industrialização de lixo urbano.
 
 
-### SUM-449 MINUTOS QUE ANTECEDEM E SUCEDEM A JORNADA DE TRABALHO. LEI Nº 10.243, DE 19.06.2001. NORMA COLETIVA. FLEXIBILIZAÇÃO. IMPOSSIBILIDADE. (conversão da Orientação Jurisprudencial nº 372 da SBDI-I) – Res. 194/2014, DEJT divulgado em 21, 22 e 23.05.2014
+### SUM-449 MINUTOS QUE ANTECEDEM E SUCEDEM A JORNADA DE TRABALHO. LEI Nº 10.243, DE 19.06.2001. NORMA COLETIVA. FLEXIBILIZAÇÃO. IMPOSSIBILIDADE (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 A partir da vigência da Lei nº 10.243, de 19.06.2001, que acrescentou o § 1º ao art. 58 da CLT, não mais prevalece cláusula prevista em convenção ou acordo coletivo que elastece o limite de 5 minutos que antecedem e sucedem a jornada de trabalho para fins de apuração das horas extras.
 
+**Histórico:**
 
-### SUM-450 FÉRIAS. GOZO NA ÉPOCA PRÓPRIA. PAGAMENTO FORA DO PRAZO. DOBRA DEVIDA. ARTS. 137 E 145 DA CLT. (Súmula declarada inconstitucional pelo Supremo Tribunal Federal, no julgamento da ADPF nº 501/SC, Rel Min. Alexandre de Moraes, DJE de 18/08/2022.)
+Súmula cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (conversão da Orientação Jurisprudencial nº 372 da SBDI-I) – Res. 194/2014, DEJT divulgado em 21, 22 e 23.05.2014
+
+
+### SUM-450 FÉRIAS. GOZO NA ÉPOCA PRÓPRIA. PAGAMENTO FORA DO PRAZO. DOBRA DEVIDA. ARTS. 137 E 145 DA CLT (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 É devido o pagamento em dobro da remuneração de férias, incluído o terço constitucional, com base no art. 137 da CLT, quando, ainda que gozadas na época própria, o empregador tenha descumprido o prazo previsto no art. 145 do mesmo diploma legal.
 
 **Histórico:**
+
+Súmula cancelada (perda de eficácia considerando a decisão da ADPF 501, a partir da publicação da ata de julgamento em 15/08/2022) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (Súmula declarada inconstitucional pelo Supremo Tribunal Federal, no julgamento da ADPF nº 501/SC, Rel Min. Alexandre de Moraes, DJE de 18/08/2022.)
 
 Redação original: (conversão da Orientação Jurisprudencial nº 386 da SBDI-I) – Res. 194/2014, DEJT divulgado em 21, 22 e 23.05.2014.
 
@@ -5678,9 +5800,15 @@ Redação original: (conversão da Orientação Jurisprudencial nº 386 da SBDI-
 Fere o princípio da isonomia instituir vantagem mediante acordo coletivo ou norma regulamentar que condiciona a percepção da parcela participação nos lucros e resultados ao fato de estar o contrato de trabalho em vigor na data prevista para a distribuição dos lucros. Assim, inclusive na rescisão contratual antecipada, é devido o pagamento da parcela de forma proporcional aos meses trabalhados, pois o ex-empregado concorreu para os resultados positivos da empresa.
 
 
-### SUM-452 DIFERENÇAS SALARIAIS. PLANO DE CARGOS E SALÁRIOS. DESCUMPRIMENTO. CRITÉRIOS DE PROMOÇÃO NÃO OBSERVADOS. PRESCRIÇÃO PARCIAL. (conversão da Orientação Jurisprudencial nº 404 da SBDI-I) - Res. 194/2014, DEJT divulgado em 21, 22 e 23.05.2014
+### SUM-452 DIFERENÇAS SALARIAIS. PLANO DE CARGOS E SALÁRIOS. DESCUMPRIMENTO. CRITÉRIOS DE PROMOÇÃO NÃO OBSERVADOS. PRESCRIÇÃO PARCIAL (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 Tratando-se de pedido de pagamento de diferenças salariais decorrentes da inobservância dos critérios de promoção estabelecidos em Plano de Cargos e Salários criado pela empresa, a prescrição aplicável é a parcial, pois a lesão é sucessiva e se renova mês a mês.
+
+**Histórico:**
+
+Súmula cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (conversão da Orientação Jurisprudencial nº 404 da SBDI-I) - Res. 194/2014, DEJT divulgado em 21, 22 e 23.05.2014
 
 
 ### SUM-453 ADICIONAL DE PERICULOSIDADE. PAGAMENTO ESPONTÂNEO. CARACTERIZAÇÃO DE FATO INCONTROVERSO. DESNECESSÁRIA A PERÍCIA DE QUE TRATA O ART. 195 DA CLT. (conversão da Orientação Jurisprudencial nº 406 da SBDI-I) - Res. 194/2014, DEJT divulgado em 21, 22 e 23.05.2014

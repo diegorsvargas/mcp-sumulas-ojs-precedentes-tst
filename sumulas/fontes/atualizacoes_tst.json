@@ -1,0 +1,216 @@
+{
+ "_leia": "Alterações publicadas depois da edição do Livro de Súmulas usado em fontes/. Cada ato lista o que muda em cada enunciado (pelo id da base). O script scripts/atualizacoes.py aplica tudo na geração. Novos atos encontrados pelo monitor do Juslaboris devem ser acrescentados aqui. Atos conferidos que não mudam nenhum enunciado vão em 'conferidos_sem_alteracao', para o monitor não os apontar de novo.",
+ "atos": [
+  {
+   "ato": "Res. 225/2025",
+   "handle": "20.500.12178/251919",
+   "data": "2025-06-30",
+   "publicacao": "Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025",
+   "link": "https://hdl.handle.net/20.500.12178/251919",
+   "alteracoes": [
+    {
+     "id": "tst-sum-6",
+     "acao": "cancelar_itens",
+     "itens": [
+      "I",
+      "II",
+      "VI-b",
+      "X"
+     ],
+     "rotulo_itens": "itens I, II, VI, alínea \"b\", e X",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-sum-90",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-sum-114",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-sum-152",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-sum-219",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-sum-228",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia considerando a decisão da Rcl 6266, a partir da publicação em 18/04/2018"
+    },
+    {
+     "id": "tst-sum-268",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-sum-277",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-sum-294",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-sum-307",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia considerando a decisão da ADI 5867, ADI 6012, ADC 58 e ADC 59, a partir da publicação da ata de julgamento dos embargos de declaração em 09/12/2021"
+    },
+    {
+     "id": "tst-sum-311",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia considerando a decisão da ADI 5867, ADI 6012, ADC 58 e ADC 59, a partir da publicação da ata de julgamento dos embargos de declaração em 09/12/2021"
+    },
+    {
+     "id": "tst-sum-320",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-sum-329",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-sum-331",
+     "acao": "cancelar_itens",
+     "itens": [
+      "I"
+     ],
+     "rotulo_itens": "item I",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-sum-366",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-sum-372",
+     "acao": "cancelar_itens",
+     "itens": [
+      "I"
+     ],
+     "rotulo_itens": "item I",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-sum-375",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia considerando a decisão do ARE 1.121.633, a partir da publicação da ata de julgamento em 14/06/2022"
+    },
+    {
+     "id": "tst-sum-377",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-sum-423",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia considerando a decisão do ARE 1.121.633, a partir da publicação da ata de julgamento em 14/06/2022"
+    },
+    {
+     "id": "tst-sum-426",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-sum-429",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-sum-437",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-sum-439",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia considerando a decisão da ADI 5867, ADI 6012, ADC 58 e ADC 59, a partir da publicação da ata de julgamento dos embargos de declaração em 09/12/2021"
+    },
+    {
+     "id": "tst-sum-444",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-sum-449",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-sum-450",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia considerando a decisão da ADPF 501, a partir da publicação da ata de julgamento em 15/08/2022"
+    },
+    {
+     "id": "tst-sum-452",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-oj-sdi1-14",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-oj-sdi1-270",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-oj-sdi1-355",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-oj-sdi1-383",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-oj-sdi1-418",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-oj-sdi1t-36",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-oj-sdc-16",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    },
+    {
+     "id": "tst-oj-tpoe-13",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 19/12/2019, pela Resolução nº 303/2019 do Conselho Nacional de Justiça"
+    },
+    {
+     "id": "tst-pn-100",
+     "acao": "cancelar",
+     "motivo": "perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017"
+    }
+   ]
+  }
+ ],
+ "conferidos_sem_alteracao": [
+  {
+   "handle": "20.500.12178/195891",
+   "ato": "Ato Regimental n. 3/2021",
+   "motivo": "Altera os arts. 109 e 297 do Regimento Interno (teses de recursos repetitivos equiparadas a súmula); não altera enunciados."
+  }
+ ]
+}

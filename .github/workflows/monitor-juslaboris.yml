@@ -1,0 +1,37 @@
+# Toda segunda-feira consulta o Juslaboris (biblioteca digital do TST) em busca
+# de resoluções sobre súmulas, OJs e precedentes normativos que ainda não estão
+# na base. Se achar, abre uma issue com o texto do ato para conferência.
+# Não altera a base sozinho. Gratuito: cerca de 1 minuto de Actions por semana.
+name: Monitor de novas súmulas (Juslaboris)
+on:
+  schedule:
+    - cron: "17 11 * * 1"   # segunda, 08:17 de Brasília
+  workflow_dispatch: {}
+permissions:
+  contents: read
+  issues: write
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Consultar o Juslaboris
+        working-directory: sumulas/scripts
+        run: python3 monitorar_juslaboris.py --saida "$RUNNER_TEMP/novidades.md"
+      - name: Abrir issue se houver novidade
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          f="$RUNNER_TEMP/novidades.md"
+          [ -s "$f" ] || { echo "Sem novidades."; exit 0; }
+          titulo="Novos atos do TST no Juslaboris para incorporar à base"
+          aberta=$(gh issue list --state open --search "\"$titulo\" in:title" --json number --jq '.[0].number')
+          if [ -n "$aberta" ]; then
+            gh issue comment "$aberta" --body-file "$f"
+          else
+            gh issue create --title "$titulo" --body-file "$f"
+          fi

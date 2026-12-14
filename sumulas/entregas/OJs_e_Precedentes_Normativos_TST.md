@@ -1,12 +1,12 @@
 # Orientações Jurisprudenciais e Precedentes Normativos do TST
 
-Total: **829** enunciados (476 vigentes e 353 cancelados).
+Total: **829** enunciados (467 vigentes e 362 cancelados).
 
 Texto reconstruído a partir da extração do PDF oficial: quebras de linha e hifenizações desfeitas, cabeçalho em destaque, histórico de redação com as redações anteriores em itálico.
 
 Ordem: Tribunal Pleno/Órgão Especial, SBDI-I, SBDI-I Transitória, SBDI-II, SDC e Precedentes Normativos.
 
-Gerado em 09/11/2026.
+Gerado em 14/12/2026.
 
 ---
 
@@ -79,9 +79,15 @@ Se não houver norma específica quanto ao prazo para interposição de recurso 
 O Presidente do TRT, em sede de precatório, não tem competência funcional para declarar a inexigibilidade do título judicial exequendo, com fundamento no art. 884, § 5º, da CLT, ante a natureza meramente administrativa do procedimento.
 
 
-### OJ-TP/OE-13 PRECATÓRIO. QUEBRA DA ORDEM DE PRECEDÊNCIA. NÃO DEMONSTRAÇÃO DA POSIÇÃO DO EXEQUENTE NA ORDEM CRONOLÓGICA. SEQUESTRO INDEVIDO. (DEJT Divulgado em 16, 17 e 20.09.2010)
+### OJ-TP/OE-13 PRECATÓRIO. QUEBRA DA ORDEM DE PRECEDÊNCIA. NÃO DEMONSTRAÇÃO DA POSIÇÃO DO EXEQUENTE NA ORDEM CRONOLÓGICA. SEQUESTRO INDEVIDO (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 É indevido o sequestro de verbas públicas quando o exequente/requerente não se encontra em primeiro lugar na lista de ordem cronológica para pagamento de precatórios ou quando não demonstrada essa condição.
+
+**Histórico:**
+
+Orientação Jurisprudencial cancelada (perda de eficácia a partir de 19/12/2019, pela Resolução nº 303/2019 do Conselho Nacional de Justiça) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (DEJT Divulgado em 16, 17 e 20.09.2010)
 
 
 ### OJ-SDI1-1 AÇÃO RESCISÓRIA. RÉU SINDICATO. LEGITIMIDADE PASSIVA "AD CAUSAM". ADMITIDA (cancelada em decorrência da sua conversão na Orientação Jurisprudencial nº 110 da SBDI-II) - DJ 29.04.2003
@@ -229,11 +235,15 @@ Redação original -
 Inserida em 14.03.1994
 
 
-### OJ-SDI1-14 AVISO PRÉVIO CUMPRIDO EM CASA. VERBAS RESCISÓRIAS. PRAZO PARA PAGAMENTO (título alterado e inserido dispositivo) - Res. 129/2005, DJ 20, 22 e 25.04.2005
+### OJ-SDI1-14 AVISO PRÉVIO CUMPRIDO EM CASA. VERBAS RESCISÓRIAS. PRAZO PARA PAGAMENTO (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 Em caso de aviso prévio cumprido em casa, o prazo para pagamento das verbas rescisórias é até o décimo dia da notificação de despedida.
 
 **Histórico:**
+
+Orientação Jurisprudencial cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (título alterado e inserido dispositivo) - Res. 129/2005, DJ 20, 22 e 25.04.2005
 
 Redação original -
 
@@ -2787,9 +2797,15 @@ Inserida em 27.09.2002
 > *269. Justiça gratuita. Requerimento de insenção de despesas processuais. Momento oportuno O benefício da justiça gratuita pode ser requerido em qualquer tempo ou grau de jurisdição, desde que, na fase recursal, seja o requerimento formulado no prazo alusivo ao recurso*
 
 
-### OJ-SDI1-270 PROGRAMA DE INCENTIVO À DEMISSÃO VOLUNTÁRIA. TRANSAÇÃO EXTRAJUDICIAL. PARCELAS ORIUNDAS DO EXTINTO CONTRATO DE TRABALHO. EFEITOS (inserida em 27.09.2002)
+### OJ-SDI1-270 PROGRAMA DE INCENTIVO À DEMISSÃO VOLUNTÁRIA. TRANSAÇÃO EXTRAJUDICIAL. PARCELAS ORIUNDAS DO EXTINTO CONTRATO DE TRABALHO. EFEITOS (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 A transação extrajudicial que importa rescisão do contrato de trabalho ante a adesão do empregado a plano de demissão voluntária implica quitação exclusivamente das parcelas e valores constantes do recibo.
+
+**Histórico:**
+
+Orientação Jurisprudencial cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (inserida em 27.09.2002)
 
 
 ### OJ-SDI1-271 RURÍCOLA. PRESCRIÇÃO. CONTRATO DE EMPREGO EXTINTO. EMENDA CONSTITUCIONAL Nº 28/2000. INAPLICABILIDADE (alterada) - DJ 22.11.2005
@@ -3470,9 +3486,15 @@ Possui natureza salarial a parcela prevista no art. 71, § 4º, da CLT, com reda
 Redação original - DJ 14.03.2008
 
 
-### OJ-SDI1-355 INTERVALO INTERJORNADAS. INOBSERVÂNCIA. HORAS EXTRAS. PERÍODO PAGO COMO SOBREJORNADA. ART. 66 DA CLT. APLICAÇÃO ANALÓGICA DO § 4º DO ART. 71 DA CLT (DJ 14.03.2008)
+### OJ-SDI1-355 INTERVALO INTERJORNADAS. INOBSERVÂNCIA. HORAS EXTRAS. PERÍODO PAGO COMO SOBREJORNADA. ART. 66 DA CLT. APLICAÇÃO ANALÓGICA DO § 4º DO ART. 71 DA CLT (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 O desrespeito ao intervalo mínimo interjornadas previsto no art. 66 da CLT acarreta, por analogia, os mesmos efeitos previstos no § 4º do art. 71 da CLT e na Súmula nº 110 do TST, devendo-se pagar a integralidade das horas que foram subtraídas do intervalo, acrescidas do respectivo adicional.
+
+**Histórico:**
+
+Orientação Jurisprudencial cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (DJ 14.03.2008)
 
 
 ### OJ-SDI1-356 PROGRAMA DE INCENTIVO À DEMISSÃO VOLUNTÁRIA (PDV). CRÉDITOS TRABALHISTAS RECONHECIDOS EM JUÍZO. COMPENSAÇÃO. IMPOSSIBILIDADE (DJ 14.03.2008)
@@ -3670,11 +3692,15 @@ Redação original - DEJT divulgado em 19, 20 e 22.04.2010..
 A Fazenda Pública, quando condenada subsidiariamente pelas obrigações trabalhistas devidas pela empregadora principal, não se beneficia da limitação dos juros, prevista no art. 1º-F da Lei nº 9.494, de 10.09.1997.
 
 
-### OJ-SDI1-383 TERCEIRIZAÇÃO. EMPREGADOS DA EMPRESA PRESTADORA DE SERVIÇOS E DA TOMADORA. ISONOMIA. ART. 12, “A”, DA LEI Nº 6.019, DE 03.01.1974 (mantida) - Res. 175/2011, DEJT divulgado em 27, 30 e 31.05.2011
+### OJ-SDI1-383 TERCEIRIZAÇÃO. EMPREGADOS DA EMPRESA PRESTADORA DE SERVIÇOS E DA TOMADORA. ISONOMIA. ART. 12, “A”, DA LEI Nº 6.019, DE 03.01.1974 (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 A contratação irregular de trabalhador, mediante empresa interposta, não gera vínculo de emprego com ente da Administração Pública, não afastando, contudo, pelo princípio da isonomia, o direito dos empregados terceirizados às mesmas verbas trabalhistas legais e normativas asseguradas àqueles contratados pelo tomador dos serviços, desde que presente a igualdade de funções. Aplicação analógica do art. 12, “a”, da Lei nº 6.019, de 03.01.1974.
 
 **Histórico:**
+
+Orientação Jurisprudencial cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (mantida) - Res. 175/2011, DEJT divulgado em 27, 30 e 31.05.2011
 
 Redação original - DEJT divulgado em 19, 20 e 22.04.2010
 
@@ -3917,9 +3943,15 @@ As organizações ou organismos internacionais gozam de imunidade absoluta de ju
 Não há prescrição total ou parcial da pretensão do trabalhador rural que reclama direitos relativos a contrato de trabalho que se encontrava em curso à época da promulgação da Emenda Constitucional nº 28, de 26.05.2000, desde que ajuizada a demanda no prazo de cinco anos de sua publicação, observada a prescrição bienal.
 
 
-### OJ-SDI1-418 EQUIPARAÇÃO SALARIAL. PLANO DE CARGOS E SALÁRIOS. APROVAÇÃO POR INSTRUMENTO COLETIVO. AUSÊNCIA DE ALTERNÂNCIA DE CRITÉRIOS DE PROMOÇÃO POR ANTIGUIDADE E MERECIMENTO. (DEJT divulgado em 12, 13 e 16.04.2012)
+### OJ-SDI1-418 EQUIPARAÇÃO SALARIAL. PLANO DE CARGOS E SALÁRIOS. APROVAÇÃO POR INSTRUMENTO COLETIVO. AUSÊNCIA DE ALTERNÂNCIA DE CRITÉRIOS DE PROMOÇÃO POR ANTIGUIDADE E MERECIMENTO (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 Não constitui óbice à equiparação salarial a existência de plano de cargos e salários que, referendado por norma coletiva, prevê critério de promoção apenas por merecimento ou antiguidade, não atendendo, portanto, o requisito de alternância dos critérios, previsto no art. 461, § 2º, da CLT.
+
+**Histórico:**
+
+Orientação Jurisprudencial cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (DEJT divulgado em 12, 13 e 16.04.2012)
 
 
 ### OJ-SDI1-419 ENQUADRAMENTO. EMPREGADO QUE EXERCE ATIVIDADE EM EMPRESA AGROINDUSTRIAL. DEFINIÇÃO PELA ATIVIDADE PREPONDERANTE DA EMPRESA. (cancelada) - Res. 200/2015, DEJT divulgado em 29.10.2015 e 03 e 04.11.2015
@@ -4176,11 +4208,15 @@ O Banco Regional de Desenvolvimento do Extremo Sul - BRDE é uma entidade autár
 Nova antecipação bimestral, na mesma época do reajuste quadrimestral, constitui verdadeiro “bis in idem”, pois o bimestre anterior, que servia como base de cálculo, já teve o INPC considerado para fim do reajuste quadrimestral. (ex-OJ nº 68 da SBDI-I - inserida em 28.11.95)
 
 
-### OJ-SDI1T-36 HORA "IN ITINERE". TEMPO GASTO ENTRE A PORTARIA DA EMPRESA E O LOCAL DO SERVIÇO. DEVIDA. AÇOMINAS (mantida) – Res. 175/2011, DEJT divulgado em 27, 30 e 31.05.2011
+### OJ-SDI1T-36 HORA "IN ITINERE". TEMPO GASTO ENTRE A PORTARIA DA EMPRESA E O LOCAL DO SERVIÇO. DEVIDA. AÇOMINAS (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 Configura-se como hora “in itinere” o tempo gasto pelo obreiro para alcançar seu local de trabalho a partir da portaria da Açominas. (ex-OJ nº 98 da SBDI-I - inserida em 30.05.1997)
 
 **Histórico:**
+
+Orientação Jurisprudencial cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (mantida) – Res. 175/2011, DEJT divulgado em 27, 30 e 31.05.2011
 
 Redação original - conversão da Orientação Jurisprudencial nº 98 da SBDI-I - Res. 129/2005, DJ 20, 22 e 25.04.2005
 
@@ -6015,9 +6051,15 @@ Inserida em 27.03.1998
 A comprovação da legitimidade "ad processum" da entidade sindical se faz por seu registro no órgão competente do Ministério do Trabalho, mesmo após a promulgação da Constituição Federal de 1988.
 
 
-### OJ-SDC-16 TAXA DE HOMOLOGAÇÃO DE RESCISÃO CONTRATUAL. ILEGALIDADE (inserida em 27.03.1998)
+### OJ-SDC-16 TAXA DE HOMOLOGAÇÃO DE RESCISÃO CONTRATUAL. ILEGALIDADE (cancelada) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 É contrária ao espírito da lei (art. 477, § 7º, da CLT) e da função precípua do Sindicato a cláusula coletiva que estabelece taxa para homologação de rescisão contratual, a ser paga pela empresa a favor do sindicato profissional.
+
+**Histórico:**
+
+Orientação Jurisprudencial cancelada (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (inserida em 27.03.1998)
 
 
 ### OJ-SDC-17 CONTRIBUIÇÕES PARA ENTIDADES SINDICAIS. INCONSTITUCIONALIDADE DE SUA EXTENSÃO A NÃO ASSOCIADOS (mantida) DEJT divulgado em 25.08.2014
@@ -6685,9 +6727,15 @@ Será devida ao empregado a indenização correspondente a 1 (um) dia de salári
 Assegura-se ao empregado, designado ou promovido, o direito de receber integralmente o salário da nova função, observando-se o disposto no art. 460 da CLT. PRECEDENTES NORMATIVOS
 
 
-### PN-100 FÉRIAS. INÍCIO DO PERÍODO DE GOZO (positivo)
+### PN-100 FÉRIAS. INÍCIO DO PERÍODO DE GOZO (cancelado) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
 
 O início das férias, coletivas ou individuais, não poderá coincidir com sábado, domingo, feriado ou dia de compensação de repouso semanal.
+
+**Histórico:**
+
+Precedente Normativo cancelado (perda de eficácia a partir de 11/11/2017, pela Lei 13.467/2017) - Res. 225/2025, DEJT divulgado em 30.06.2025, 01.07.2025 e 02.07.2025
+
+Situação anterior ao cancelamento: (positivo)
 
 
 ### PN-101 ADICIONAL DE TRANSFERÊNCIA (positivo) – (cancelado pela SDC em sessão de 02.06.1998 - homologação Res. 81/1998, DJ 20.08.1998)

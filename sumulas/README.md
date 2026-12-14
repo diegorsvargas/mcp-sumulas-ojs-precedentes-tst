@@ -43,6 +43,14 @@ python3 gerar_md.py && python3 gerar_excel.py && python3 gerar_site.py
 
 Requer `pdftotext` (poppler-utils) e o pacote Python `xlsxwriter`.
 
-Para atualizar a base quando o tribunal publicar novos enunciados, substitua os arquivos em `fontes/` e rode os comandos acima.
+### Atualizações posteriores ao Livro de Súmulas
+
+O PDF do TST em `fontes/` reflete os atos até 2017. O que o TST publicou depois fica em `fontes/atualizacoes_tst.json` (hoje: **Res. 225/2025**, que cancelou 27 súmulas, total ou parcialmente, 7 OJs e o PN 100). O script `scripts/atualizacoes.py` aplica essas mudanças na geração: cancelamento total vira "Cancelada", com a situação anterior guardada no histórico; o item cancelado recebe a marca `[Item cancelado - Res. ...]`.
+
+**Monitor automático:** toda segunda-feira o GitHub Actions (`.github/workflows/monitor-juslaboris.yml`) consulta o Juslaboris, a biblioteca digital do TST, que aceita acesso automatizado (o site do TST e o do TRT4 bloqueiam). Se houver resolução nova sobre súmulas, OJs ou PNs, ele abre uma issue com o texto do ato. Para incorporar, registre o ato em `atualizacoes_tst.json` e rode os geradores. Se o ato não muda nada, registre-o em `conferidos_sem_alteracao`. Para rodar o monitor à mão: `python3 scripts/monitorar_juslaboris.py`.
+
+**TRT4:** o site do TRT4 bloqueia robôs. Para atualizar, baixe o PDF de súmulas, substitua `fontes/Sumulas_TRT4.pdf` e rode os comandos acima.
+
+O conector MCP lê `data/base.json` do site publicado. Depois do merge, ele passa a responder com a base nova em até 1 hora, sem novo deploy.
 
 > Os textos vêm da extração automática dos documentos oficiais. Confira a redação no site do tribunal antes de citar em peças.

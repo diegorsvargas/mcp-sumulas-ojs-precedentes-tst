@@ -6,7 +6,7 @@ import subprocess
 from comum import FONTES, DADOS, Vocabulario, espacos, unir_linhas, limpar_texto
 
 PDF = FONTES / "Sumulas_TRT4.pdf"
-TXT = subprocess.run(["pdftotext", str(PDF), "-"], capture_output=True, text=True, check=True).stdout
+TXT = subprocess.run(["pdftotext", str(PDF), "-"], capture_output=True, text=True, encoding="utf-8", check=True).stdout
 VOC = Vocabulario([TXT])
 INICIO = re.compile(r"^Súmula\s+n[º°o]\s*(\d+)\s*[-–]\s*(.*)$")
 PUBLICACAO = re.compile(r"^(Resolu[çc][ãa]o\s+Adm|Res\.\s*Adm)", re.I)

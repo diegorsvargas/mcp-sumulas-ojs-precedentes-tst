@@ -1,0 +1,17 @@
+{
+ "_leia": "O livro oficial do TST em fontes/Livro_TST_Sumulas_OJs_PNs.rtf já incorpora os atos até a data em 'livro_atualizado_ate'. Atos publicados depois disso e ainda não refletidos no livro podem ser registrados em 'atos' (o script scripts/atualizacoes.py os aplica na geração). Quando o TST publicar um livro novo, basta substituir o .rtf e esvaziar 'atos'. Atos conferidos que não exigem mudança vão em 'conferidos_sem_alteracao', para o monitor do Juslaboris não os apontar de novo.",
+ "livro_atualizado_ate": "2026-12-14",
+ "atos": [],
+ "conferidos_sem_alteracao": [
+  {
+   "handle": "20.500.12178/251919",
+   "ato": "Res. 225/2025",
+   "motivo": "Já incorporada ao livro oficial (cancelamentos em vermelho)."
+  },
+  {
+   "handle": "20.500.12178/195891",
+   "ato": "Ato Regimental n. 3/2021",
+   "motivo": "Altera os arts. 109 e 297 do Regimento Interno (teses de recursos repetitivos equiparadas a súmula); não altera enunciados."
+  }
+ ]
+}

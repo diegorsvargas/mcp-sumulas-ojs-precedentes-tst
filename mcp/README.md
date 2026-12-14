@@ -2,7 +2,7 @@
 
 Servidor MCP que deixa o Claude consultar a base de Súmulas, OJs e Precedentes Normativos do TST e Súmulas do TRT4. Roda no **Cloudflare Workers, plano gratuito** (100 mil consultas por dia), sem bibliotecas externas.
 
-Os dados vêm de `https://slimlegaltech.me/sumulas/data/base.json`, a mesma base do site. Atualizou o site, o conector acompanha em até 1 hora.
+Os dados vêm de `https://slimlegaltech.me/sumulas/data/base.json`, a mesma base do site. Atualizou o site, o conector acompanha em até 2 horas (1 hora de cache da Cloudflare mais 1 hora de memória do conector). Se o site ficar fora do ar, o conector tenta continuar respondendo com a última versão que já tinha carregado.
 
 ## Ferramentas oferecidas ao Claude
 
@@ -61,7 +61,7 @@ O conector aparece também no app de desktop e no celular, na mesma conta.
 
 ## Testes
 
-`npm test` simula o Claude chamando o servidor com a base local (`sumulas/data/base.json`): 12 verificações, incluindo Súmula 331, OJ 394, busca sem acento, trecho exato e tratamento de erros.
+`npm test` simula o Claude chamando o servidor com a base local (`sumulas/data/base.json`): 14 verificações, incluindo Súmula 331, OJ 394, busca sem acento, trecho exato e tratamento de erros.
 
 ## Observações
 

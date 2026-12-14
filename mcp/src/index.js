@@ -9,7 +9,7 @@ const VERSOES_PROTOCOLO = ["2025-06-18", "2025-03-26", "2024-11-05"];
 const SERVIDOR = { name: "sumulas-trabalhistas", title: "Súmulas Trabalhistas (TST e TRT4)", version: "1.0.0" };
 const DATA_URL_PADRAO = "https://slimlegaltech.me/sumulas/data/base.json";
 const SITE_PADRAO = "https://slimlegaltech.me/sumulas/";
-const CACHE_MS = 60 * 60 * 1000; // recarrega a base no máximo a cada 1 hora
+const CACHE_MS = 60 * 60 * 1000; // recarrega a base no máximo a cada 1 hora (+ até 1 hora de cache da Cloudflare)
 
 const FONTES = {
   "sumula-tst": "Súmula TST",
@@ -93,7 +93,7 @@ export function norm(s) {
   return String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 }
 
-function preparar(base) {
+export function preparar(base) {
   for (const r of base) {
     r._t = norm(r.sigla + " " + r.titulo);
     r._e = norm([r.situacao, r.publicacao, ...r.enunciado].join(" "));
@@ -106,12 +106,15 @@ async function carregar(env) {
   if (env.__dados) return env.__dados; // usado nos testes
   if (cache.dados && Date.now() - cache.em < CACHE_MS) return cache.dados;
   const url = env.DATA_URL || DATA_URL_PADRAO;
-  const resp = await fetch(url, { cf: { cacheTtl: 3600, cacheEverything: true } });
-  if (!resp.ok) {
-    if (cache.dados) return cache.dados; // usa a última versão boa
-    throw new Error(`Não foi possível carregar a base (${resp.status}).`);
+  try {
+    const resp = await fetch(url, { cf: { cacheTtl: 3600, cacheEverything: true } });
+    if (!resp.ok) throw new Error(`Não foi possível carregar a base (${resp.status}).`);
+    cache = { dados: preparar(await resp.json()), em: Date.now() };
+  } catch (e) {
+    // Site fora do ar, rede instável ou arquivo corrompido: usa a última versão boa.
+    if (cache.dados) return cache.dados;
+    throw e;
   }
-  cache = { dados: preparar(await resp.json()), em: Date.now() };
   return cache.dados;
 }
 

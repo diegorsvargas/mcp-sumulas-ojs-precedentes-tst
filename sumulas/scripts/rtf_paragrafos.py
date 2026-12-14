@@ -18,6 +18,12 @@ BLOCOS = ("p", "h1", "h2", "h3", "h4", "h5", "h6", "li", "td")
 
 def rtf_para_html(rtf: Path) -> str:
     soffice = shutil.which("soffice") or shutil.which("libreoffice")
+    if not soffice:  # Windows: o instalador não põe o LibreOffice no PATH
+        for pasta in (r"C:\Program Files\LibreOffice\program", r"C:\Program Files (x86)\LibreOffice\program"):
+            exe = Path(pasta) / "soffice.exe"
+            if exe.exists():
+                soffice = str(exe)
+                break
     if not soffice:
         raise SystemExit("É preciso o LibreOffice (comando soffice) para ler o .rtf.")
     with tempfile.TemporaryDirectory() as tmp:

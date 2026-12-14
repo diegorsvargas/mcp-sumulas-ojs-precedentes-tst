@@ -17,15 +17,16 @@ import urllib.parse
 import urllib.request
 
 from atualizacoes import handles_conhecidos
+from comum import FONTES
 
 BASE = "https://juslaboris.tst.jus.br"
-# O Livro de Súmulas usado em fontes/ incorpora os atos até a Res. 220/2017.
-CORTE = "2017-12-31"
+# Só interessam atos posteriores à data do livro oficial usado em fontes/.
+CORTE = json.loads((FONTES / "atualizacoes_tst.json").read_text(encoding="utf-8")).get("livro_atualizado_ate", "2017-12-31")
 CONSULTAS = [
     'dc.type.ato:Resolução AND dc.type.genre:Jurisprudência',
-    'subject:Súmula AND author:"Tribunal Superior do Trabalho" AND dateIssued:[2018 TO 2100]',
-    'subject:"Orientação jurisprudencial" AND dateIssued:[2018 TO 2100]',
-    'subject:"Precedente normativo" AND dateIssued:[2018 TO 2100]',
+    'subject:Súmula AND author:"Tribunal Superior do Trabalho" AND dateIssued:[2025 TO 2100]',
+    'subject:"Orientação jurisprudencial" AND dateIssued:[2025 TO 2100]',
+    'subject:"Precedente normativo" AND dateIssued:[2025 TO 2100]',
 ]
 AGENTE = "monitor-banco-sumulas/1.0 (GitHub Actions; consulta semanal)"
 

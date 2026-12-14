@@ -5,6 +5,10 @@ from atualizacoes import aplicar
 from comum import DADOS, RAIZ, sem_acento
 
 ENTREGAS = RAIZ / "entregas"
+TST_FONTE = ("Texto extraído do livro oficial do TST (versão RTF, atualizada até 14/12/2026): cabeçalho em "
+             "destaque, teses reafirmadas em IRR e histórico de redação com as redações anteriores em itálico.")
+TRT4_FONTE = ("Texto reconstruído a partir da extração do PDF oficial: quebras de linha e hifenizações "
+              "desfeitas, cabeçalho em destaque, histórico de redação com as redações anteriores em itálico.")
 SEP = "\n\n\n"  # duas linhas em branco entre um enunciado e outro
 
 
@@ -24,6 +28,10 @@ def bloco_md(r):
     linhas = [f"### {r['cabecalho']}", ""]
     for p in r["enunciado"]:
         linhas += [p, ""]
+    for x in r.get("irr", []):
+        linhas += [f"**Tese reafirmada em {x['cabecalho']}**", ""]
+        for p in x["texto"]:
+            linhas += [p, ""]
     if r["historico"]:
         linhas += ["**Histórico:**", ""]
         for h in r["historico"]:
@@ -34,13 +42,12 @@ def bloco_md(r):
     return "\n".join(linhas).rstrip()
 
 
-def escrever_md(nome, titulo, registros, nota=""):
+def escrever_md(nome, titulo, registros, nota="", fonte_txt=TST_FONTE):
     vig = sum(r["status"] == "Vigente" for r in registros)
     cab = [
         f"# {titulo}", "",
         f"Total: **{len(registros)}** enunciados ({vig} vigentes e {len(registros) - vig} cancelados).", "",
-        "Texto reconstruído a partir da extração do PDF oficial: quebras de linha e hifenizações "
-        "desfeitas, cabeçalho em destaque, histórico de redação com as redações anteriores em itálico.", "",
+        fonte_txt, "",
     ]
     if nota:
         cab += [nota, ""]
@@ -51,6 +58,7 @@ def escrever_md(nome, titulo, registros, nota=""):
 
 def texto_busca(r, com_historico=False):
     partes = [r["sigla"], r["titulo"], r["situacao"], " ".join(r["enunciado"])]
+    partes += [x["cabecalho"] + " " + " ".join(x["texto"]) for x in r.get("irr", [])]
     if com_historico:
         partes += [h["texto"] for h in r["historico"]]
     return sem_acento(" ".join(partes)).lower()
@@ -63,7 +71,7 @@ def main():
     escrever_md("OJs_e_Precedentes_Normativos_TST.md",
                 "Orientações Jurisprudenciais e Precedentes Normativos do TST", oj_pn,
                 "Ordem: Tribunal Pleno/Órgão Especial, SBDI-I, SBDI-I Transitória, SBDI-II, SDC e Precedentes Normativos.")
-    escrever_md("Sumulas_TRT4.md", "Súmulas do TRT da 4ª Região (RS)", trt4)
+    escrever_md("Sumulas_TRT4.md", "Súmulas do TRT da 4ª Região (RS)", trt4, fonte_txt=TRT4_FONTE)
     base = sum_tst + oj_pn + trt4
     for r in base:
         r.setdefault("rotulo", r["tipo"])

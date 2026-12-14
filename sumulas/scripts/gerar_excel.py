@@ -20,8 +20,12 @@ FONTES = ["Todas", "S√∫mula TST", "OJ SBDI-I", "OJ SBDI-II", "OJ SBDI-I Transit√
 base = json.loads((DADOS / "base.json").read_text(encoding="utf-8"))
 
 
+def textos_irr(r):
+    return ["TESE REAFIRMADA EM " + x["cabecalho"] + "\n" + "\n".join(x["texto"]) for x in r.get("irr", [])]
+
+
 def enunciado(r):
-    return "\n\n".join(r["enunciado"])[:LIM]
+    return "\n\n".join(r["enunciado"] + textos_irr(r))[:LIM]
 
 
 def historico(r):
@@ -30,7 +34,7 @@ def historico(r):
 
 
 def busca(r):
-    return sem_acento(" ".join([r["sigla"], r["titulo"], r["situacao"], " ".join(r["enunciado"])])).lower()[:LIM]
+    return sem_acento(" ".join([r["sigla"], r["titulo"], r["situacao"], " ".join(r["enunciado"] + textos_irr(r))])).lower()[:LIM]
 
 
 wb = xlsxwriter.Workbook(str(SAIDA))

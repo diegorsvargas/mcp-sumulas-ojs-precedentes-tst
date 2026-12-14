@@ -18,6 +18,8 @@ FONTES = ["Todas", "Súmula TST", "OJ SBDI-I", "OJ SBDI-II", "OJ SBDI-I Transit�
           "PN", "Súmula TRT4"]
 
 base = json.loads((DADOS / "base.json").read_text(encoding="utf-8"))
+# a planilha cobre os enunciados; os julgados do Pleno ficam só no site
+base = [r for r in base if r["tipo"] != "Julgado do Pleno"]
 
 
 def textos_irr(r):

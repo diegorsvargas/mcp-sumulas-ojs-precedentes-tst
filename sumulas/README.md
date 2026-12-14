@@ -37,7 +37,7 @@ index.html  sistema de busca (gerado)
 
 ```bash
 cd sumulas/scripts
-python3 parse_tst_livro.py && python3 parse_trt4.py
+python3 parse_tst_livro.py && python3 parse_tst_julgados.py && python3 parse_trt4.py
 python3 gerar_md.py && python3 gerar_excel.py && python3 gerar_site.py
 ```
 
@@ -53,6 +53,12 @@ A fonte do TST é o livro oficial de Súmulas, OJs e PNs na **versão RTF** (tst
 Ao final, o parser confere se todas as séries estão completas e se a cor do cabeçalho bate com o texto "(cancelada)".
 
 **Para atualizar o TST:** baixe a versão RTF nova do livro, substitua o .rtf em `fontes/`, ajuste `livro_atualizado_ate` em `fontes/atualizacoes_tst.json` e rode os comandos acima. Atos publicados depois do livro e ainda não incorporados a ele podem ser registrados em `atos`, no mesmo arquivo. O script `scripts/atualizacoes.py` aplica esses atos.
+
+### Julgados do Pleno e da SDI-Plena (processos suspensos)
+
+O arquivo `fontes/TST_julgados_pleno_processos_suspensos.csv` contém a tabela "Processos Suspensos para o Tribunal Pleno – Julgados" (tst.jus.br/web/guest/processos-suspensos-pleno/julgados). São 216 julgamentos de IUJ, incidentes de inconstitucionalidade e revisão ou cancelamento de súmulas e OJs. A tabela foi exportada pelo Claude in Chrome, porque o site do TST bloqueia acesso automatizado. `scripts/parse_tst_julgados.py` gera `data/tst_julgados.json`.
+
+No site, os julgados aparecem como o tipo de decisão "Julgados do Pleno e da SDI-Plena", com o tema, o resultado e o botão "Abrir processo no TST". 143 processos antigos só têm link para o sistema antigo do TST, que pode não abrir. Os julgados não entram na planilha. Para atualizar, exporte a tabela de novo com as mesmas colunas, substitua o CSV e rode `parse_tst_julgados.py` e os geradores.
 
 **Monitor automático:** toda segunda-feira o GitHub Actions (`.github/workflows/monitor-juslaboris.yml`) consulta o Juslaboris, a biblioteca digital do TST, que aceita acesso automatizado (o site do TST e o do TRT4 bloqueiam). Se houver resolução nova sobre súmulas, OJs ou PNs, ele abre uma issue com o texto do ato. Para incorporar, baixe o livro RTF atualizado do TST ou registre o ato em `atualizacoes_tst.json`, e rode os geradores. Se o ato não muda nada, registre-o em `conferidos_sem_alteracao`. Para rodar o monitor à mão: `python3 scripts/monitorar_juslaboris.py`.
 

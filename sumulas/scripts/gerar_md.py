@@ -72,7 +72,9 @@ def main():
                 "Orientações Jurisprudenciais e Precedentes Normativos do TST", oj_pn,
                 "Ordem: Tribunal Pleno/Órgão Especial, SBDI-I, SBDI-I Transitória, SBDI-II, SDC e Precedentes Normativos.")
     escrever_md("Sumulas_TRT4.md", "Súmulas do TRT da 4ª Região (RS)", trt4, fonte_txt=TRT4_FONTE)
-    base = sum_tst + oj_pn + trt4
+    arq_julg = DADOS / "tst_julgados.json"
+    julgados = json.loads(arq_julg.read_text(encoding="utf-8")) if arq_julg.exists() else []
+    base = sum_tst + oj_pn + trt4 + julgados
     for r in base:
         r.setdefault("rotulo", r["tipo"])
     (DADOS / "base.json").write_text(json.dumps(base, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

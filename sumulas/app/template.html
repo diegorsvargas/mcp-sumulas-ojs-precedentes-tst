@@ -91,6 +91,9 @@ article.card.cancel { background: color-mix(in srgb, var(--surface) 92%, var(--w
 .texto p:last-child { margin-bottom: 0; }
 .texto p.cancelado, .texto .cancelado { color: var(--warn); }
 .texto p.cancelado::before { content: "Cancelado · "; font: 700 0.72rem var(--font-ui); letter-spacing: 0.05em; text-transform: uppercase; }
+.pill.jul { color: var(--accent); background: var(--accent-soft); }
+.actions a.btn-link { color: var(--accent); font-size: 0.82rem; font-weight: 600; padding: 5px 8px; border-radius: 6px; text-decoration: none; }
+.actions a.btn-link:hover { background: var(--accent-soft); }
 .pill.parcial { color: var(--warn); background: transparent; border: 1px solid currentColor; }
 .irr { border-left: 3px solid var(--accent); background: var(--accent-soft); border-radius: 0 6px 6px 0; padding: 8px 12px; display: grid; gap: 4px; max-width: 72ch; }
 .irr .irr-cab { font: 600 0.8rem/1.4 var(--font-ui); color: var(--accent); }
@@ -142,7 +145,7 @@ footer a { color: var(--accent); }
           <option value="oj">Orientações Jurisprudenciais</option>
           <option value="pn">Precedentes Normativos</option>
           <option value="irr">Teses de IRR (recursos repetitivos)</option>
-          <option value="pendente">Julgados ainda não publicados</option>
+          <option value="julgado">Julgados do Pleno e da SDI-Plena (IUJ, inconstitucionalidade, revisão de súmulas)</option>
         </select>
       </label>
       <div class="seg" id="situacao" role="group" aria-label="Situação">
@@ -173,7 +176,7 @@ footer a { color: var(--accent); }
     <button type="button" class="more" id="mais" hidden>Mostrar mais</button>
     <footer>
       <div>Busca sem acentos e sem diferença de maiúsculas. Várias palavras: todas precisam aparecer. Use <code>"aspas"</code> para trecho exato e <code>-palavra</code> para excluir. Digite só o número para buscar pela numeração; prefixos como <code>sum</code>, <code>oj</code>, <code>oj sdi2</code>, <code>pn</code> e <code>trt4</code> restringem a fonte.</div>
-      <div>Fontes: livro oficial de Súmulas, OJs e Precedentes Normativos do TST (versão RTF atualizada até 14/12/2026, com a Res. 225/2025 e as teses de IRR) e compilado de Súmulas do TRT da 4ª Região. Confira sempre a redação no site do tribunal antes de citar.</div>
+      <div>Fontes: livro oficial de Súmulas, OJs e Precedentes Normativos do TST (versão RTF atualizada até 14/12/2026, com a Res. 225/2025 e as teses de IRR) ; tabela de julgados do Tribunal Pleno e da SDI-Plena em processos suspensos (tst.jus.br, exportada em 14/12/2026); e compilado de Súmulas do TRT da 4ª Região. Confira sempre a redação no site do tribunal antes de citar.</div>
       <!--REPO-ONLY--><div>Baixar: <a href="entregas/Sumulas_TST_Banco_de_Busca.xlsx">planilha Excel com painel de busca</a> · <a href="entregas/Sumulas_TST_formatadas.md">Súmulas TST (.md)</a> · <a href="entregas/OJs_e_Precedentes_Normativos_TST.md">OJs e PNs (.md)</a> · <a href="entregas/Sumulas_TRT4.md">Súmulas TRT4 (.md)</a></div><!--/REPO-ONLY-->
     </footer>
   </div>
@@ -188,7 +191,7 @@ footer a { color: var(--accent); }
   var FONTES = [
     ["Súmula TST", "Súmulas TST"], ["OJ SBDI-I", "OJ SBDI-I"], ["OJ SBDI-II", "OJ SBDI-II"],
     ["OJ SBDI-I Transitória", "OJ SBDI-I Trans."], ["OJ SDC", "OJ SDC"], ["OJ TP/OE", "OJ TP/OE"],
-    ["PN", "Precedentes Normativos"], ["Súmula TRT4", "Súmulas TRT4"]
+    ["PN", "Precedentes Normativos"], ["Súmula TRT4", "Súmulas TRT4"], ["Julgados Pleno TST", "Julgados Pleno/SDI"]
   ];
   var ORDEM = {}; FONTES.forEach(function (f, i) { ORDEM[f[0]] = i; });
   var POR_PAGINA = 30;
@@ -255,10 +258,12 @@ footer a { color: var(--accent); }
     if (r.tipo === "Súmula") return "sumula";
     if (r.tipo === "Orientação Jurisprudencial") return "oj";
     if (r.tipo === "Precedente Normativo") return "pn";
-    if (r.tipo === "Julgado não publicado") return "pendente";
+    if (r.tipo === "Julgado do Pleno") return "julgado";
     if (r.tipo === "Tese de IRR") return "irr";
     return "";
   }
+  // julgados não têm situação vigente/cancelada: o filtro de situação não se aplica a eles
+  function statusOk(r) { return !estado.status || r.status === estado.status || r.status === "Julgado"; }
   function tipoOk(r) {
     if (!estado.tipo) return true;
     if (estado.tipo === "irr") return tipoDe(r) === "irr" || r.irr.length > 0;
@@ -278,10 +283,10 @@ footer a { color: var(--accent); }
       return { p: p, res: res, termos: [] };
     }
     var base = DADOS.filter(function (r) {
-      return ativos.indexOf(r.rotulo) !== -1 && (!estado.status || r.status === estado.status) && tipoOk(r);
+      return ativos.indexOf(r.rotulo) !== -1 && statusOk(r) && tipoOk(r);
     });
     if (p.modo === "listar") {
-      base.sort(function (a, b) { return (ORDEM[a.rotulo] - ORDEM[b.rotulo]) || (a.numero - b.numero); });
+      base.sort(function (a, b) { return (ORDEM[a.rotulo] - ORDEM[b.rotulo]) || (a.numero - b.numero) || String(b.data || "").localeCompare(String(a.data || "")); });
       return { p: p, res: base, termos: [] };
     }
     res = [];
@@ -298,7 +303,7 @@ footer a { color: var(--accent); }
       if (frase.indexOf(" ") !== -1) score += contar(r._t, frase) * 12 + contar(r._e, frase) * 6;
       r._s = score; res.push(r);
     });
-    res.sort(function (a, b) { return (b._s - a._s) || (ORDEM[a.rotulo] - ORDEM[b.rotulo]) || (a.numero - b.numero); });
+    res.sort(function (a, b) { return (b._s - a._s) || (ORDEM[a.rotulo] - ORDEM[b.rotulo]) || (a.numero - b.numero) || String(b.data || "").localeCompare(String(a.data || "")); });
     return { p: p, res: res, termos: p.termos };
   }
 
@@ -326,6 +331,7 @@ footer a { color: var(--accent); }
   // ---------- citação
   function nomeLongo(r) {
     switch (r.rotulo) {
+      case "Julgados Pleno TST": return "TST, " + r.orgao + ", " + r.sigla;
       case "Súmula TST": return "Súmula nº " + r.numero + " do TST";
       case "Súmula TRT4": return "Súmula nº " + r.numero + " do TRT da 4ª Região";
       case "PN": return "Precedente Normativo nº " + r.numero + " da SDC do TST";
@@ -336,7 +342,7 @@ footer a { color: var(--accent); }
   function citacao(r) {
     return nomeLongo(r) + " — " + r.titulo + (r.status === "Cancelada" ? " (CANCELADA)" : "") + "\n\n" + r.enunciado.join("\n") +
       r.irr.map(function (x) { return "\n\nTese reafirmada em " + x.cabecalho + "\n" + x.texto.join("\n"); }).join("") +
-      "\n\n(" + r.cabecalho + ")";
+      "\n\n(" + r.cabecalho + ")" + (r.link ? "\n" + r.link : "");
   }
 
   // ---------- render
@@ -360,13 +366,15 @@ footer a { color: var(--accent); }
 
   function card(r, termos, aberto) {
     var cancel = r.status === "Cancelada";
+    var julgado = r.status === "Julgado";
     var sit = [r.situacao, r.publicacao].filter(Boolean).join(" · ");
-    var enun = r.enunciado.length ? r.enunciado : ["(O texto desta " + (r.tipo === "Súmula" ? "súmula" : "orientação") + " não consta no livro oficial; veja o cabeçalho e o histórico.)"];
+    var enun = r.enunciado.length ? r.enunciado : julgado ? ["(Resultado ainda não informado na tabela do TST: o acórdão pode não ter sido publicado. Consulte o processo.)"] : ["(O texto desta " + (r.tipo === "Súmula" ? "súmula" : "orientação") + " não consta no livro oficial; veja o cabeçalho e o histórico.)"];
     var tamanho = enun.join(" ").length;
     var longo = tamanho > 900 && !aberto;
     var h = '<article class="card' + (cancel ? " cancel" : "") + '" data-id="' + r.id + '">' +
       '<div class="meta"><span class="sigla">' + esc(r.sigla) + '</span><span class="fonte">' + esc(r.rotulo === "PN" ? "Precedente Normativo" : r.rotulo) + '</span>' +
-      '<span class="pill ' + (cancel ? "no" : "ok") + '">' + (cancel ? "Cancelada" : "Vigente") + "</span>" +
+      (julgado ? '<span class="pill jul">Julgado</span>' :
+        '<span class="pill ' + (cancel ? "no" : "ok") + '">' + (cancel ? "Cancelada" : "Vigente") + "</span>") +
       (r.marcas && r.marcas.length ? '<span class="pill parcial">Itens cancelados</span>' : "") + "</div>" +
       "<h2>" + realcar(r.titulo, termos) + "</h2>" +
       (sit ? '<div class="sit">' + realcar(sit, termos) + "</div>" : "") +
@@ -379,6 +387,9 @@ footer a { color: var(--accent); }
       return x.tipo === "evento" ? '<div class="ev">' + realcar(x.texto, termos) + "</div>" : '<p class="old">' + realcar(x.texto, termos) + "</p>";
     }).join("") + "</div>";
     h += '<div class="actions">' +
+      (r.link ? '<a class="btn-link" href="' + esc(r.link) + '" target="_blank" rel="noopener">Abrir processo no TST' +
+        (r.link_legado ? " (sistema antigo, pode não abrir)" : "") + "</a>" : "") +
+      (r.links_adicionais || []).map(function (u) { return '<a class="btn-link" href="' + esc(u) + '" target="_blank" rel="noopener">Link citado</a>'; }).join("") +
       (longo ? '<button type="button" data-a="ler">Ler íntegra</button>' : "") +
       (r.historico.length ? '<button type="button" data-a="hist" aria-expanded="' + (aberto ? "true" : "false") + '">' + (aberto ? "Ocultar histórico" : "Histórico de redação (" + r.historico.length + ")") + "</button>" : "") +
       '<button type="button" data-a="copiar">Copiar texto</button>' +
@@ -394,6 +405,7 @@ footer a { color: var(--accent); }
       var alvo = p.fontes ? p.fontes.map(function (f) { return nomes[f]; }).join(", ") : "todas as fontes selecionadas";
       el.innerHTML = "<strong>" + n + "</strong>" + plural + " com o nº <strong>" + p.numero + "</strong> em " + esc(alvo) + " (vigentes e canceladas)";
     } else if (p.modo === "listar") {
+      if (estado.tipo === "julgado") { el.innerHTML = "<strong>" + n + "</strong> julgados do Pleno e da SDI-Plena"; return; }
       el.innerHTML = "<strong>" + n + "</strong> enunciados " + (estado.status === "Vigente" ? "vigentes" : estado.status === "Cancelada" ? "cancelados" : "") + " nas fontes selecionadas";
     } else {
       el.innerHTML = "<strong>" + n + "</strong>" + plural + " para <strong>" + esc(estado.q.trim()) + "</strong>";
@@ -428,10 +440,10 @@ footer a { color: var(--accent); }
   }
 
   function chips() {
-    var cont = {}; DADOS.forEach(function (r) { if ((!estado.status || r.status === estado.status) && tipoOk(r)) cont[r.rotulo] = (cont[r.rotulo] || 0) + 1; });
+    var cont = {}; DADOS.forEach(function (r) { if (statusOk(r) && tipoOk(r)) cont[r.rotulo] = (cont[r.rotulo] || 0) + 1; });
     var sel = document.getElementById("tipo"); sel.value = estado.tipo;
-    var temPend = DADOS.some(function (r) { return tipoDe(r) === "pendente"; });
-    sel.querySelector('option[value="pendente"]').hidden = !temPend;
+    var temJulg = DADOS.some(function (r) { return tipoDe(r) === "julgado"; });
+    sel.querySelector('option[value="julgado"]').hidden = !temJulg;
     document.getElementById("fontes").innerHTML = FONTES.map(function (f) {
       return '<button type="button" class="chip" data-f="' + esc(f[0]) + '" aria-pressed="' + (estado.fontes[f[0]] ? "true" : "false") + '">' + esc(f[1]) + ' <span class="n">' + (cont[f[0]] || 0) + "</span></button>";
     }).join("");
@@ -503,7 +515,9 @@ footer a { color: var(--accent); }
   });
 
   var vig = DADOS.filter(function (r) { return r.status === "Vigente"; }).length;
-  document.getElementById("total").textContent = DADOS.length.toLocaleString("pt-BR") + " enunciados · " + vig.toLocaleString("pt-BR") + " vigentes";
+  var nJulg = DADOS.filter(function (r) { return r.status === "Julgado"; }).length;
+  document.getElementById("total").textContent = (DADOS.length - nJulg).toLocaleString("pt-BR") + " enunciados · " + vig.toLocaleString("pt-BR") + " vigentes" +
+    (nJulg ? " · " + nJulg.toLocaleString("pt-BR") + " julgados do Pleno" : "");
   chips(); render();
 })();
 </script>
